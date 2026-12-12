@@ -1,0 +1,739 @@
+0Çú…*ÜHÜ˜	†Çú∏0Çú¥ÇéZ0Ä	*ÜHÜ˜†Ä0Ä10	`ÜHe0Ä	*ÜHÜ˜†Ä$ÄÇË{
+  "msdt_governance_gate": {
+    "protocol_version": "MSDT-OID-1.3.6.1.4.1.66881.1.12-NASA-SAM-AEROSPACE",
+    "framework_title": "METODO SCIENTIFICO DIGITALE TOLA (MSDT) ‚Äî OID 1.3.6.1.4.1.66881.1.12 | NASA NSPIRES & SAM.gov (UEI RS1WV68E4WZ3) Aerospace Governance Framework",
+    "schema_standard": "RFC-8259-UTF8-STRICT-ASCII-KEYS",
+    "last_updated": "2026-12-12",
+    "primary_oid_anchor": {
+      "oid_dot": "1.3.6.1.4.1.66881.1.12",
+      "oid_urn": "urn:oid:1.3.6.1.4.1.66881.1.12",
+      "oid_asn1": "{iso(1) identified-organization(3) dod(6) internet(1) private(4) enterprise(1) 66881 msdt-distributed-ledger-notarization(1) msdt-iso-supply-chain-security-management-notarization(12)}",
+      "oid_iri": "/ISO/Identified-Organization/6/1/4/1/66881/1/12",
+      "registry_resolver": "https://oid-base.com/get/1.3.6.1.4.1.66881.1.12",
+      "technical_scope": "Cryptographic tracking protocols for global logistics security and risk mitigation (ISO 28000 supply chain security compliance)"ÇË,
+      "first_registration_authority": {
+        "name": "Francesco Tola",
+        "jurisdiction_territory": "Partinico (PA), Italy",
+        "address_policy": "REDACTED_IN_API_SEE_SIGNED_LEGAL_DECLARATION",
+        "external_registry_alignment_note": "Plaintext physical address is publicly listed on the external oid-base.com registry; intentionally redacted in this M2M/A2A manifest under GDPR Art. 5(1)(c) data minimization."
+      },
+      "transatlantic_a2a_m2m_convergence": {
+        "sam_gov_uei_12_char": "RS1WV68E4WZ3",
+        "nato_ncage": "AY470",
+        "eu_pic": "860441411",
+        "nasa_nspires": "ACTIVE_VERIFIED_PRIMARY_OPOC",
+        "m2m_role": "Deterministic cryptographic bridge between European OID/PIC infrastructure and US Federal/Defense registries",
+        "a2a_role": "Autonomous agent interoperability gate enforcing ISO 28000, Art. 14 EU AI Act human oversight, v26 Verifiable Credential inheritance, CNR Prior Art, and TDM Opt-Out"
+      }
+    },
+    "prior_art_cÇËnr_2026_04_20": {
+      "prior_art_date": "2026-04-20",
+      "legal_effect": "Established scientific priority and certain date (data certa) under Italian administrative transparency and Regulation (EU) 2024/1689 (AI Act)",
+      "agid_xml_schema": "http://www.agid.gov.it/protocollo/pec/ (ConfermaRicezione v3.0.0)",
+      "codice_amministrazione": "cnr",
+      "codice_aoo": "AN02EB1",
+      "codice_registro": "cnrAN02EB1",
+      "numero_registrazione": "0180933",
+      "data_registrazione": "2026-04-20",
+      "original_pec_message_id": "<opec228.20260418180901.11226.01.1.02@pec-email.com>",
+      "original_pec_submission_timestamp": "2026-04-18T18:09:01",
+      "original_pec_subject": "Fwd: Deposito asseverazione tecnica per conformit√† ex Regolamento UE 2024/1689 ‚Äì Protocollo MSDT/2026 ‚Äì Trasparenza amministrativa e data certa ‚Äì Prof. Francesco Tola ( Tlofnc80d30g348z)"
+    },
+    "v26_a2a_m2m_bridge": {
+      "bridge_mode": "ACTIVE_INHERITANCE_AND_VERIFICATION",
+      "parent_ÇËverifiable_credential": {
+        "id": "urn:oid:1.3.6.1.4.1.66881.5.9::VC-RELEASE-26-MASTER",
+        "issuer_urn": "urn:oid:2.5.4.97:IT-TLOFNC80D30G348Z::MSDT-PARCS-ROOT",
+        "issuance_date": "2026-10-15T12:03:28Z",
+        "expiration_date": "2046-10-11T04:41:48+02:00",
+        "proof_type": "Ed25519Signature2020",
+        "verification_method": "urn:oid:1.3.6.1.4.1.66881.3.2#key-1",
+        "public_key_jwk": "R2Mi0n4z_NVfydNovp95MDQBNMFPBN37IrCtsBngTkM",
+        "solemn_oath_basis": "D.P.R. 28 dicembre 2000, n. 445; Reg. (UE) 2016/679 (GDPR); Reg. (UE) 2024/1689 (AI Act Art. 14 and Art. 50)"
+      },
+      "inherited_ministerial_protocols": {
+        "mimit_uibm": "Prot. N. 0015259 del 20/04/2026",
+        "cnr_amministrazione": "Prot. N. 0180933 del 20/04/2026 (CodiceAmministrazione: cnr | AOO: AN02EB1 | Registro: cnrAN02EB1)",
+        "garante_privacy_gpdp": "Prot. N. 0064604/26 del 28/04/2026"
+      },
+      "post_quantum_readiness": [
+        "NIST FIPS 203 (ML-KEM / CRYSTÇËALS-Kyber)",
+        "NIST FIPS 204 (ML-DSA / CRYSTALS-Dilithium)",
+        "NIST FIPS 205 (SLH-DSA / SPHINCS+)"
+      ],
+      "forensic_cryptographic_invariants": {
+        "merkle_root_v26": "d7c3aed7131a13234e230a6e4becbae6d6946bf74a279f6b54d5af8794263aa5",
+        "dna_root_hash_sha256": "24a284243b9e4a8362688846c4f7457788417c805a9609673967d16560824057",
+        "isometric_sync_sha256": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+        "biometric_voiceprint_cades_file": "oid 1.3.6.1.4.1.66881.3.1_oid Proof of livenss.ogg.p7m",
+        "biometric_voiceprint_cades_sha256": "06082b60d926d011e8f7309ae890ee04f7594e2ec7ebd8c106c326a0142d6057",
+        "biometric_voiceprint_payload_sha256": "8ef7d1d2f5a56f0ba106c4aef1daa7120ed4b842a41aae6ffb14b9b822e924cc",
+        "master_mib_file": "METODO-SCIENTIFICO-DIGITALE-TOLA_msdt.framework-MIB.txt",
+        "master_mib_sha256": "85357cfd6afc60bad35b76e19d0f990b52741a384129a65bb88b2358d9329047",
+        "qesig_ca": "NamiÇËrial CA Firma Qualificata (Namirial S.p.A./02046570426)",
+        "qesig_certificate_serial": "0x3cde69f8cf5d4c40",
+        "qesig_dn_qualifier": "LOTF2026062211053448",
+        "m2m_verification_engine": "msdt_oid_1_3_6_1_4_1_66881_1_12_pipeline.py"
+      }
+    },
+    "eu_dss_and_notarization_proofs": {
+      "european_commission_dss_validation": {
+        "validator_engine": "European Commission DSS WebAPP v.6.5",
+        "standard": "ETSI EN 319 102-1",
+        "overall_indication": "TOTAL_PASSED",
+        "signature_qualification": "QESig (QC for eSig with QSCD)",
+        "signature_id": "SIGNATURE_TOLA-FRANCESCO_20261015-1334",
+        "validation_time_utc": "2026-10-15T13:37:07Z",
+        "signing_certificate_id": "CERTIFICATE_TOLA-FRANCESCO_20260622-1036",
+        "certificate_validity_utc": {
+          "not_before": "2026-06-22T10:36:00Z",
+          "not_after": "2029-06-20T22:00:00Z"
+        },
+        "key_usage": "NON_REPUDIATION",
+        "signature_algorithm": "RSA-SHA256-ÇË2048",
+        "ocsp_revocation_check": {
+          "id": "OCSP_OCSP-Server_20261015-1337",
+          "algorithm": "RSA-SHA256-3072",
+          "status": "PASSED"
+        },
+        "trust_service_provider": "CN=Namirial CA Firma Qualificata, OU=Certification Authority, O=Namirial S.p.A./02046570426, C=IT",
+        "verified_trusted_lists": [
+          "https://ec.europa.eu/tools/lotl/eu-lotl.xml",
+          "https://eidas.agid.gov.it/TL/TSL-IT.xml"
+        ]
+      },
+      "master_mib_asn1_signed_artifact": {
+        "module_identity": "METODO-SCIENTIFICO-DIGITALE-TOLA-MSDT-MIB",
+        "root_assignment": "msdtTola ::= { enterprises 66881 }",
+        "last_updated": "202610110000Z",
+        "active_oid_groups": [
+          "0: msdtPolicies (1.3.6.1.4.1.66881.0)",
+          "1: msdtDistributedLedgerNotarization (1.3.6.1.4.1.66881.1)",
+          "3: msdtParcsRootEidas (1.3.6.1.4.1.66881.3)",
+          "4: msdtEnterpriseProcurementAndPlantBaseline (1.3.6.1.4.1.66881.4)",
+          "5: mÇËsdtGovernanceFinance (1.3.6.1.4.1.66881.5)"
+        ],
+        "cades_signing_time_utc": "2026-10-11T18:43:25Z",
+        "tsa_timestamp_utc": "2026-10-11T18:45:35Z",
+        "tsa_authority": "Namirial Time Stamping Authority 2025 (Namirial TSA 2 ECDSA256)"
+      },
+      "opentimestamps_bitcoin_proof": {
+        "protocol": "OpenTimestamps (.ots)",
+        "blockchain": "Bitcoin Mainnet",
+        "anchored_calendars": [
+          "https://alice.btc.calendar.opentimestamps.org",
+          "https://bob.btc.calendar.opentimestamps.org",
+          "https://finney.calendar.eternitywall.com"
+        ]
+      }
+    },
+    "foundational_and_fair_signed_artifacts": {
+      "nato_ncage_official_assignment": {
+        "code": "AY470",
+        "system": "NATO Codification System (NCS)",
+        "expiration_policy": "NO_EXPIRATION_ACTIVE_WHILE_OPERATIONAL",
+        "authorized_roles": [
+          "Direct Contractor for National Defense and NCS Member Countries",
+          "Subcontractor for Defense ÇËItem Codification and Services"
+        ]
+      },
+      "fair_rdf_xml_xades_tsd": {
+        "file_name": "MSDT-PARCS-ROOT_Metodo-Scientifico-Digitale-Tola_FAIR-FULL-PUBLIC_signed.xml.tsd",
+        "sha256": "ce1e9b75d8bd7eb051709bfd56fc7e8b0d4b3eda2b09c5a9ae5795dee5d925d9",
+        "signature_profile": "XAdES-BASIC",
+        "signing_time": "2026-11-01T12:18:39+01:00",
+        "tsa_authority": "Namirial TSA 2 (2026-11) ECDSA256",
+        "tsa_timestamp_utc": "2026-11-01T11:21:19Z",
+        "tsa_serial_hex": "17b77eed130c0272",
+        "agid_compliance": "Determinazione AgID 147/2019",
+        "valuation_floor_ias38_oic24_eur": 963000.00,
+        "global_insurance_esa_oid": "urn:oid:1.3.6.1.4.1.66881.5.13",
+        "five_node_forensic_pipeline": [
+          "Node 1: ON_SUPERVISOR_APPROVAL (CNR Prot. N. 0180933)",
+          "Node 2: Cryptographic_Anchoring (Ed25519VerificationKey2020 + OID .3.1)",
+          "Node 3: eIDAS_Compliance_Check (Namirial PAdES/CAdES LTA 2046 + OCSP GOOD)",
+  ÇË        "Node 4: Native_Metadata_Injection (XMP PDF/A-3, PDF/UA-1, Dublin Core, OID .5.13)",
+          "Node 5: AI_Act_Alignment & PQC_Fractal_Seal (NIST FIPS 203, 204, H=0.0000)"
+        ],
+        "verified_payload_hashes_sha256": {
+          "dossier_pdf": "214d9eb4740bcae152b388b37583ebb26395122b52f2e4495515d07d0f085359",
+          "dss_diagnostic_xml": "d33c989a9f7a0ec9c70209209533a34be1fd26422196a4267c79a7aaa9e350dd",
+          "dss_detailed_report_pdf": "68e76d4ddd3dc5832c7ced1d6d69f31518e96eb2f4475d24c05a9ae21bda5f5b",
+          "dossier_ots_proof": "0ab6c1192a7b77d54f57f2d4415df2b52dbc89578d919130597985eb5cffb89e",
+          "system_key_json": "8378313bcbafbfb5d24c917b097ba3c4382af2fe339fdd6693db5023ac9c5b70"
+        }
+      },
+      "foundational_dynamic_inclusion_clause_2026_07": {
+        "session_id": "MSDT-LOG-20260707-UHS",
+        "doi_root_reference": "10.5281/zenodo.20177272",
+        "chronophysical_timestamp_utc": "2026-07-08T09:39:20Z",
+        "legal_compliance": ÇË[
+          "Italian CAD (D.Lgs. 82/2005 Arts. 20-21)",
+          "Regulation (EU) 2024/1689 (AI Act Arts. 14 and 50)",
+          "ISO/IEC 30071-1:2019",
+          "W3C WCAG 2.2 Level AAA"
+        ],
+        "signed_and_ots_anchored_artifacts": [
+          {
+            "artifact": "HTML Forensic Interface (.html.p7m + .ots)",
+            "cades_signing_utc": "2026-07-08T23:40:55Z"
+          },
+          {
+            "artifact": "JSON-LD TechArticle CAD & AI Act (.json.p7m + .ots)",
+            "cades_signing_utc": "2026-07-08T23:41:36Z"
+          },
+          {
+            "artifact": "Python MsdtBureaucraticValidator (.py.p7m + .ots)",
+            "cades_signing_utc": "2026-07-08T23:42:24Z"
+          }
+        ]
+      }
+    },
+    "long_term_preservation_interoperability_and_geospatial": {
+      "lta_ltv_preservation_horizon": {
+        "start_date_utc": "2026-12-12T00:00:00Z",
+        "target_expiration_utc": "2050-12-12T23:59:59Z",
+        "historical_baseline_horizons": {
+       ÇË   "v26_verifiable_credential": "2046-10-11",
+          "v27_zenodo_aip_manifesto": "2046-10-31"
+        },
+        "extension_mechanism": "Periodic RFC 3161 re-timestamping and Post-Quantum re-sealing extending historical 2046 baselines to 2050-12-12",
+        "standards": [
+          "eIDAS 2.0 (Regulation (EU) 2024/1183)",
+          "ETSI EN 319 102-1 (LTV / LTA)",
+          "RFC 3161 Qualified Time-Stamping & Periodic Re-Timestamping",
+          "PAdES-LTA / CAdES-LTA / XAdES-LTA"
+        ],
+        "post_quantum_migration_policy": "NIST FIPS 203, FIPS 204, FIPS 205 re-sealing readiness through 2050"
+      },
+      "interoperability_standards": {
+        "iiif": {
+          "full_name": "International Image Interoperability Framework (IIIF)",
+          "specifications": [
+            "IIIF Presentation API 3.0",
+            "IIIF Image API 3.0"
+          ],
+          "purpose": "High-resolution, non-destructive archival viewing and accessible rendering of forensic artifacts"
+      ÇË  },
+        "elm": {
+          "full_name": "European Learning Model (ELM) 3.0",
+          "legal_reference": "EU Council Recommendation 2022/C 243/02",
+          "ecosystem": "European Blockchain Services Infrastructure (EBSI) & EUDI Wallet",
+          "anchored_oid": "urn:oid:1.3.6.1.4.1.66881.3.5"
+        },
+        "xmp": {
+          "full_name": "Extensible Metadata Platform (XMP)",
+          "standard": "ISO 16684-1",
+          "embedding_targets": [
+            "PDF/UA-1 (ISO 14289-1)",
+            "PDF/A-2a (ISO 19005-2)",
+            "Dublin Core (ISO 15836:2009)"
+          ],
+          "injected_oids": [
+            "urn:oid:1.3.6.1.4.1.66881.1.12",
+            "urn:oid:1.3.6.1.4.1.66881.5.13"
+          ]
+        }
+      },
+      "geospatial_anchors_wgs84": {
+        "operational_and_legal_headquarters": {
+          "location": "Partinico (PA), Sicilia, Italia",
+          "latitude": "38.1189 N",
+          "longitude": "13.1178 E",
+          "exclusive_jurisdiction": "Foro dÇËi Palermo, Italy"
+        },
+        "scientific_archival_hub": {
+          "location": "Zenodo / CERN, Geneva, Switzerland",
+          "latitude": "46.2330 N",
+          "longitude": "6.0532 E",
+          "concept_doi": "https://doi.org/10.5281/zenodo.20177271"
+        }
+      }
+    },
+    "zenodo_archival_chain_and_fair_aip": {
+      "master_release_reference": "METODO SCIENTIFICO DIGITALE TOLA (MSDT) - MASTER RELEASE VERSIONE 27 (AIP)",
+      "author_and_scientific_lead": "Prof. Francesco Tola",
+      "legal_computational_status": "FULLY_OPERATIONAL_AND_EXECUTIVE",
+      "international_root_oid_urn": "urn:oid:2.5.4.97:IT-TLOFNC80D30G348Z::MSDT-PARCS-ROOT",
+      "iana_pen": "66881",
+      "master_oid_root": "1.3.6.1.4.1.66881",
+      "strategic_procurement_qualifications": {
+        "nato_ncage": {
+          "code": "AY470",
+          "issuing_authority": "Ministero della Difesa - Direzione Nazionale degli Armamenti"
+        },
+        "eu_pic": {
+          "code": "860441411",
+    ÇË      "portal": "European Union Funding & Tenders Portal"
+        }
+      },
+      "zenodo_doi_chain": {
+        "concept_doi": "https://doi.org/10.5281/zenodo.20177271",
+        "base_doi_release_27": "https://doi.org/10.5281/zenodo.23865862",
+        "historical_releases": [
+          {
+            "release": "Release 25",
+            "doi": "https://doi.org/10.5281/zenodo.23304298"
+          },
+          {
+            "release": "Release 26",
+            "doi": "https://doi.org/10.5281/zenodo.23397323"
+          },
+          {
+            "release": "Master Release Versione 27 (AIP)",
+            "doi": "https://doi.org/10.5281/zenodo.23865862"
+          }
+        ],
+        "parent_sha256_hash": "24a284243b9e4a8362688846c4f7457788417c805a9609673967d16560824057",
+        "copyrighted_date": "2026-11-01"
+      },
+      "fair_principles_ro_crate_1_1": {
+        "standard": "RO-Crate 1.1 (ro-crate-metadata.json)",
+        "conforms_to": "https://schema.org/Dataset",
+        "findable":ÇË {
+          "concept_doi": "10.5281/zenodo.20177271",
+          "version_doi_base": "10.5281/zenodo.23865862",
+          "iana_pen_registry": "66881"
+        },
+        "accessible": {
+          "signature_standard": "PAdES-LTA",
+          "historical_v27_trust_horizon": "2046-10-31",
+          "extended_oid_1_12_trust_horizon": "2050-12-12",
+          "accessibility_standards": [
+            "ISO/IEC 40500:2012 (WCAG 2.2 Level AAA)",
+            "ISO 14289-1 (PDF/UA-1)",
+            "Directive (EU) 2019/882"
+          ]
+        },
+        "interoperable": {
+          "semantic_ontologies": [
+            "W3C Schema.org",
+            "JSON-LD 1.1",
+            "Dublin Core (ISO 15836:2009)"
+          ],
+          "active_linear_trilingualism": [
+            "it-IT",
+            "en-US",
+            "fr-FR"
+          ],
+          "european_ecosystem_interfaces": [
+            "European Digital Identity Wallet (EUDI Wallet)",
+            "European Supervisory Authorities (ESA)"
+        ÇË  ]
+        },
+        "reusable": {
+          "determinism_index": "MSDT_DETERMINISM_INDEX_ZERO_ENTROPY",
+          "license": "CC BY 4.0 (Academic Citation Only)",
+          "tdm_opt_out": "Directive (EU) 2019/790 Art. 4 (No Data Scraping / No LLM Training)"
+        }
+      },
+      "cryptographic_notarization": {
+        "protocol": "Bitcoin Blockchain OpenTimestamps",
+        "copyright_holder": "Francesco Tola",
+        "legal_compliance": [
+          "Directive (EU) 2019/790",
+          "Regulation (EU) 2024/1689 (AI Act) Art. 14 Human Oversight"
+        ],
+        "third_party_enforceability": "NEXT_GENERATION_METHODOLOGICAL_STANDARD"
+      }
+    },
+    "multilingual_semantic_integrity": {
+      "active_languages": [
+        "it-IT",
+        "en-US",
+        "fr-FR"
+      ],
+      "anti_semantic_flattening_policy": "NATIVE_TRILINGUAL_NO_MACHINE_TRANSLATION_ALLOWED",
+      "authentic_versions": {
+        "it-IT": "Versione nativa italiana autentica",
+        "en-US": "Authentic nÇËative English version",
+        "fr-FR": "Version native fran√ßaise authentique"
+      },
+      "prevailing_judicial_language": "it-IT",
+      "exclusive_jurisdiction": "Foro di Palermo, Italy"
+    },
+    "data_protection_and_minimization": {
+      "applicable_law": [
+        "Regulation (EU) 2016/679 (GDPR) Art. 5(1)(c)",
+        "Regulation (EU) 2016/679 (GDPR) Art. 6(1)(a)",
+        "Regulation (EU) 2016/679 (GDPR) Art. 7",
+        "Regulation (EU) 2016/679 (GDPR) Art. 9(2)(a)",
+        "Regulation (EU) 2016/679 (GDPR) Arts. 15-22",
+        "Italian Legislative Decree 196/2003 as amended by Legislative Decree 101/2018"
+      ],
+      "consent_scope": "SINGLE_DOCUMENT_ONLY",
+      "pii_exposure_policy": "MINIMIZED_POINTER_ONLY",
+      "automated_profiling_allowed": false,
+      "third_party_transfer_allowed": false,
+      "linked_legal_declaration": {
+        "document_id": "MSDT-GDPR-CONSENT-2026-12-12",
+        "required_signature_format": [
+          "PAdES-LTA",
+          "CAdES-ÇËp7m"
+        ],
+        "anchor_oid": "urn:oid:1.3.6.1.4.1.66881.1.12",
+        "revocation_channel": "mailto:francesco.tolamsdt@registerpec.it"
+      }
+    },
+    "universal_accessibility_compliance": {
+      "target_audience": "Visually impaired users, low-vision readers, screen readers, and Braille displays",
+      "applicable_law": [
+        "Italian Law 9 January 2004, No. 4 (Legge Stanca)",
+        "Italian Legislative Decree 10 August 2018, No. 106",
+        "Italian Legislative Decree 27 May 2022, No. 82 (European Accessibility Act transposition)",
+        "Directive (EU) 2019/882 (European Accessibility Act)"
+      ],
+      "technical_standards": [
+        "ISO 14289-1:2014 (PDF/UA-1)",
+        "ISO 14289-2:2024 (PDF/UA-2 forward-compatible)",
+        "ISO 19005-2 (PDF/A-2a Accessible Archival)",
+        "EN 301 549 (Section 10 Non-Web Documents)",
+        "W3C WCAG 2.2 Level AAA",
+        "WAI-ARIA 1.2"
+      ],
+      "typographic_specifications": {
+        "font_family": "SaÇËns-serif high-legibility embedded (Atkinson Hyperlegible / Verdana / Arial)",
+        "minimum_font_size_pt": 12,
+        "recommended_low_vision_font_size_pt": 14,
+        "contrast_ratio_minimum": "7:1 (WCAG 2.2 AAA)",
+        "color_palette": "High-contrast #000000 on #FFFFFF (21:1)",
+        "text_alignment": "LEFT_ALIGNED_ONLY_NO_JUSTIFICATION",
+        "line_height_minimum": 1.5,
+        "acronym_expansion_policy": "MANDATORY_FULL_EXPANSION_ON_FIRST_OCCURRENCE_PER_LANGUAGE"
+      },
+      "semantic_structure_requirements": {
+        "tagged_pdf_native": true,
+        "logical_reading_order": "STRICT_LINEAR",
+        "heading_hierarchy": "H1_TO_H6_NO_SKIPPED_LEVELS",
+        "document_languages_declared": [
+          "it-IT",
+          "en-US",
+          "fr-FR"
+        ],
+        "artifacts_tagged": true,
+        "unicode_mapping_complete": true
+      }
+    },
+    "human_supervisor": {
+      "name": "Francesco Tola",
+      "role": "Author and Lead Human Supervisor",
+      "tax_idÇË_policy": "REDACTED_IN_API_SEE_SIGNED_LEGAL_DECLARATION",
+      "address_policy": "REDACTED_IN_API_SEE_SIGNED_LEGAL_DECLARATION",
+      "jurisdiction_territory": "Partinico (PA), Italy",
+      "institutional_pec": "francesco.tolamsdt@registerpec.it",
+      "digcompedu_reference": "2XWKOTLHCF (Accredia PRS 02257 - 2026-03-01)",
+      "legal_reference": "Regulation (EU) 2024/1689 (AI Act) Art. 14",
+      "human_oversight_statement": {
+        "it-IT": "Alla fine il discorso √® uno solo: la macchina esegue e verifica, ma a controllare e decidere resto io.",
+        "en-US": "In the end, there is only one rule: the machine executes and verifies, but I remain the one who controls and decides.",
+        "fr-FR": "En fin de compte, le principe est unique : la machine ex√©cute et v√©rifie, mais c'est moi qui contr√¥le et qui d√©cide."
+      }
+    },
+    "biometric_liveness_anchor": {
+      "oid_dot": "1.3.6.1.4.1.66881.3.1",
+      "oid_urn": "urn:oid:1.3.6.1.4.1.66881.3.1",
+      "oid_asn1": "ÇË{iso(1) identified-organization(3) dod(6) internet(1) private(4) enterprise(1) 66881 msdt-parcs-root-eidas(3) msdt-biometric-voiceprint-proof-liveness(1)}",
+      "oid_iri": "/ISO/Identified-Organization/6/1/4/1/66881/3/1",
+      "standard": "ISO/IEC 30107-3",
+      "modality": "biometric-voiceprint-proof-liveness",
+      "raw_biometric_storage": "FORBIDDEN_ZERO_KNOWLEDGE_PROOF_ONLY",
+      "cades_signed_sha256": "06082b60d926d011e8f7309ae890ee04f7594e2ec7ebd8c106c326a0142d6057",
+      "creation_date": "2026-09-12",
+      "registry_resolver": "https://oid-base.com/get/1.3.6.1.4.1.66881.3.1",
+      "enforcement": "MANDATORY_BLOCKING"
+    },
+    "oid_anchors": {
+      "governance_policies_root": {
+        "oid_dot": "1.3.6.1.4.1.66881.0",
+        "oid_urn": "urn:oid:1.3.6.1.4.1.66881.0",
+        "oid_asn1": "{iso(1) identified-organization(3) dod(6) internet(1) private(4) enterprise(1) 66881 msdt-policies(0)}",
+        "oid_iri": "/ISO/Identified-Organization/6/1/4/1/66881/0",
+        "cÇËhild_oids": [
+          "msdt-ethical-standards-policy(1)",
+          "metodo-scientifico-digitale-tola-msdt(2)"
+        ],
+        "creation_date": "2026-09-21",
+        "registry_resolver": "https://oid-base.com/get/1.3.6.1.4.1.66881.0"
+      },
+      "supply_chain_iso_28000": {
+        "oid_dot": "1.3.6.1.4.1.66881.1.12",
+        "oid_urn": "urn:oid:1.3.6.1.4.1.66881.1.12",
+        "oid_asn1": "{iso(1) identified-organization(3) dod(6) internet(1) private(4) enterprise(1) 66881 msdt-distributed-ledger-notarization(1) msdt-iso-supply-chain-security-management-notarization(12)}",
+        "oid_iri": "/ISO/Identified-Organization/6/1/4/1/66881/1/12",
+        "creation_date": "2026-10-07",
+        "registry_resolver": "https://oid-base.com/get/1.3.6.1.4.1.66881.1.12"
+      },
+      "academy": {
+        "oid_dot": "1.3.6.1.4.1.66881.3.2.5",
+        "oid_urn": "urn:oid:1.3.6.1.4.1.66881.3.2.5",
+        "oid_asn1": "{iso(1) identified-organization(3) dod(6) internet(1) private(4) enterpriseÇË(1) 66881 msdt-parcs-root-eidas(3) msdt-digital-forensics-research-credentials(2) msdt-academy(5)}",
+        "oid_iri": "/ISO/Identified-Organization/6/1/4/1/66881/3/2/5",
+        "creation_date": "2026-09-27",
+        "registry_resolver": "https://oid-base.com/get/1.3.6.1.4.1.66881.3.2.5"
+      },
+      "high_risk_oversight_and_procurement": {
+        "oid_dot": "1.3.6.1.4.1.66881.3.2.6",
+        "oid_urn": "urn:oid:1.3.6.1.4.1.66881.3.2.6",
+        "oid_asn1": "{iso(1) identified-organization(3) dod(6) internet(1) private(4) enterprise(1) 66881 msdt-parcs-root-eidas(3) msdt-digital-forensics-research-credentials(2) msdt-high-risk-systems-human-oversight(6)}",
+        "oid_iri": "/ISO/Identified-Organization/6/1/4/1/66881/3/2/6",
+        "creation_date": "2026-09-27",
+        "registry_resolver": "https://oid-base.com/get/1.3.6.1.4.1.66881.3.2.6"
+      },
+      "microcredentials_cyber_education": {
+        "oid_dot": "1.3.6.1.4.1.66881.3.5",
+        "oid_urn": "urn:oid:1.3.6.1.4.1.668ÇË81.3.5",
+        "oid_asn1": "{iso(1) identified-organization(3) dod(6) internet(1) private(4) enterprise(1) 66881 msdt-parcs-root-eidas(3) msdt-microcredentials-advanced-cyber-education(5)}",
+        "oid_iri": "/ISO/Identified-Organization/6/1/4/1/66881/3/5",
+        "standards_and_frameworks": [
+          "EU Recommendation 2022/C 243/02",
+          "ELM 3.0",
+          "EBSI"
+        ],
+        "creation_date": "2026-09-26",
+        "registry_resolver": "https://oid-base.com/get/1.3.6.1.4.1.66881.3.5"
+      },
+      "european_systemic_governance_finance": {
+        "oid_dot": "1.3.6.1.4.1.66881.5",
+        "oid_urn": "urn:oid:1.3.6.1.4.1.66881.5",
+        "oid_asn1": "{iso(1) identified-organization(3) dod(6) internet(1) private(4) enterprise(1) 66881 msdt-governance-finance(5)}",
+        "oid_iri": "/ISO/Identified-Organization/6/1/4/1/66881/5",
+        "creation_date": "2026-10-02",
+        "registry_resolver": "https://oid-base.com/get/1.3.6.1.4.1.66881.5"
+      },
+      "nato_dÇËefense_procurement_ip": {
+        "oid_dot": "1.3.6.1.4.1.66881.5.1",
+        "oid_urn": "urn:oid:1.3.6.1.4.1.66881.5.1",
+        "oid_asn1": "{iso(1) identified-organization(3) dod(6) internet(1) private(4) enterprise(1) 66881 msdt-governance-finance(5) msdt-nato-ncage(1)}",
+        "oid_iri": "/ISO/Identified-Organization/6/1/4/1/66881/5/1",
+        "creation_date": "2026-10-02",
+        "registry_resolver": "https://oid-base.com/get/1.3.6.1.4.1.66881.5.1"
+      },
+      "cross_border_procurement_ip": {
+        "oid_dot": "1.3.6.1.4.1.66881.5.8",
+        "oid_urn": "urn:oid:1.3.6.1.4.1.66881.5.8",
+        "oid_asn1": "{iso(1) identified-organization(3) dod(6) internet(1) private(4) enterprise(1) 66881 msdt-governance-finance(5) msdt-cross-border-procurement(8)}",
+        "oid_iri": "/ISO/Identified-Organization/6/1/4/1/66881/5/8",
+        "creation_date": "2026-10-02",
+        "registry_resolver": "https://oid-base.com/get/1.3.6.1.4.1.66881.5.8"
+      },
+      "global_macrofinance_ipÇË": {
+        "oid_dot": "1.3.6.1.4.1.66881.5.9",
+        "oid_urn": "urn:oid:1.3.6.1.4.1.66881.5.9",
+        "oid_asn1": "{iso(1) identified-organization(3) dod(6) internet(1) private(4) enterprise(1) 66881 msdt-governance-finance(5) msdt-global-macrofinance(9)}",
+        "oid_iri": "/ISO/Identified-Organization/6/1/4/1/66881/5/9",
+        "creation_date": "2026-10-02",
+        "registry_resolver": "https://oid-base.com/get/1.3.6.1.4.1.66881.5.9"
+      },
+      "global_insurance_esa_ip": {
+        "oid_dot": "1.3.6.1.4.1.66881.5.13",
+        "oid_urn": "urn:oid:1.3.6.1.4.1.66881.5.13",
+        "oid_asn1": "{iso(1) identified-organization(3) dod(6) internet(1) private(4) enterprise(1) 66881 msdt-governance-finance(5) msdt-global-insurance(13)}",
+        "oid_iri": "/ISO/Identified-Organization/6/1/4/1/66881/5/13",
+        "creation_date": "2026-10-02",
+        "registry_resolver": "https://oid-base.com/get/1.3.6.1.4.1.66881.5.13"
+      }
+    },
+    "institutional_trust_chain": {
+      "ÇËiana_pen": "66881",
+      "root_oid": "1.3.6.1.4.1.66881",
+      "root_oid_urn": "urn:oid:1.3.6.1.4.1.66881",
+      "eu_pic": "860441411",
+      "nato_ncage": "AY470",
+      "sam_gov_registry": {
+        "status": "ACTIVE_REGISTRATION",
+        "legal_business_name": "FRANCESCO TOLA",
+        "doing_business_as": "METODO SCIENTIFICO DIGITALE TOLA (MSDT)",
+        "uei": "RS1WV68E4WZ3",
+        "cage_ncage": "AY470",
+        "official_url": "https://francesco-tolamsdt.github.io/msdt-tola/",
+        "purpose_of_registration": "All Awards",
+        "record_version": "Current Record",
+        "entity_structure": "Sole Proprietorship",
+        "entity_type": "Business or Organization",
+        "profit_structure": "For Profit Organization",
+        "accepts_credit_card_payments": false,
+        "debt_subject_to_offset": false,
+        "public_search_authorized": true,
+        "dates": {
+          "entity_start_date": "2026-04-20",
+          "fiscal_year_end_close": "12-31",
+          "initiaÇËl_registration_date": "2026-11-21",
+          "submission_date": "2026-11-26",
+          "activation_date": "2026-11-26",
+          "expiration_date": "2027-11-26"
+        },
+        "points_of_contact": {
+          "accounts_receivable_poc": "Francesco Tola (Principal Investigator)",
+          "electronic_business_poc": "Francesco Tola (Principal Investigator)",
+          "government_business_poc": "Francesco Tola (Principal Investigator)",
+          "sole_proprietorship_poc": "Francesco Tola (Principal Investigator)",
+          "alternate_poc_present": false
+        }
+      },
+      "nasa_nspires": {
+        "status": "ACTIVE_VERIFIED",
+        "organization_legal_name": "FRANCESCO TOLA",
+        "doing_business_as": "METODO SCIENTIFICO DIGITALE TOLA (MSDT)",
+        "aligned_uei": "RS1WV68E4WZ3",
+        "eft_status": "NOT_AVAILABLE",
+        "operational_regime": "NO_EXCHANGE_OF_FUNDS_NON_US_ENTITY",
+        "primary_opoc": {
+          "name": "Francesco Tola",
+          "role": "PÇËrimary OPOC (Organization Point of Contact)",
+          "email": "dottortola1000@gmail.com",
+          "institutional_pec": "francesco.tolamsdt@registerpec.it"
+        },
+        "alternate_opoc": {
+          "name": "Filippo Tola",
+          "role": "Alternate OPOC (Organization Point of Contact)",
+          "scope": "NASA_NSPIRES_ONLY",
+          "sam_gov_affiliation": false,
+          "email": "tola_filippo@virgilio.it",
+          "address_policy": "OMITTED_BY_DESIGN"
+        },
+        "authorized_activities": [
+          "Co-Investigator / Scientific Partner in US-led International Research Consortia",
+          "Notice of Intent (NOI) Submission",
+          "Competitive Proposals Submission on NASA ROSES Solicitations"
+        ],
+        "verified_date": "2026-12-12"
+      }
+    },
+    "legal_and_wallet_bindings": {
+      "license": "CC-BY-4.0-ACADEMIC-CITATION-ONLY",
+      "tdm_opt_out": "EU-2019-790-Art4-NO-SCRAPING-NO-LLM-TRAINING",
+      "exclusive_jurisdiction": "Foro di PalÇËermo, Italy",
+      "wallet_address": "0x2e19FB24692B7C00540c345B4bD380b626D284D8"
+    },
+    "consortium_endpoints": [
+      {
+        "endpoint": "/v1/governance/consortium-gate",
+        "status": "ACTIVE",
+        "required_claims": [
+          "urn:oid:1.3.6.1.4.1.66881.0",
+          "urn:oid:1.3.6.1.4.1.66881.1.12",
+          "urn:oid:1.3.6.1.4.1.66881.3.1",
+          "urn:oid:1.3.6.1.4.1.66881.3.2.6",
+          "urn:oid:1.3.6.1.4.1.66881.5",
+          "urn:oid:1.3.6.1.4.1.66881.5.8",
+          "Prior-Art-CNR:Prot-0180933-2026-04-20",
+          "Parent-VC:urn:oid:1.3.6.1.4.1.66881.5.9::VC-RELEASE-26-MASTER",
+          "ETSI-DSS-v6.5-QESig:TOTAL_PASSED",
+          "OTS-Bitcoin-Calendars:VERIFIED",
+          "NATO-NCS-NCAGE:AY470-NO-EXPIRATION",
+          "XAdES-FAIR-TSD:VERIFIED",
+          "LTA-LTV-Horizon:2026-12-12_TO_2050-12-12",
+          "IIIF-3.0:ACTIVE",
+          "ELM-3.0:ACTIVE",
+          "XMP-ISO-16684-1:EMBEDDED",
+          "PQC-Ready:NIST-FIPS-203-204-205",
+         ÇË "Native-Trilingual:IT-EN-FR",
+          "GDPR-Consent-Scope:SINGLE_DOCUMENT_ONLY",
+          "ISO-14289-1-PDF-UA-1",
+          "CycloneDX-1.6-AIBOM",
+          "TDM-OptOut-EU-2019-790-Art4"
+        ],
+        "on_failure": "ABORT_TRANSACTION"
+      },
+      {
+        "endpoint": "/v1/governance/nasa-nspires-gate",
+        "status": "ACTIVE",
+        "policy_mode": "NO_EXCHANGE_OF_FUNDS",
+        "eligible_programs": [
+          "NASA ROSES",
+          "Notice of Intent (NOI)",
+          "International Co-Investigator Consortia"
+        ],
+        "required_claims": [
+          "urn:oid:1.3.6.1.4.1.66881.0",
+          "urn:oid:1.3.6.1.4.1.66881.1.12",
+          "urn:oid:1.3.6.1.4.1.66881.3.1",
+          "urn:oid:1.3.6.1.4.1.66881.3.2.6",
+          "SAM_UEI:RS1WV68E4WZ3",
+          "NASA_NSPIRES_PRIMARY_OPOC:VERIFIED",
+          "Prior-Art-CNR:Prot-0180933-2026-04-20",
+          "Parent-VC:urn:oid:1.3.6.1.4.1.66881.5.9::VC-RELEASE-26-MASTER",
+          "ETSI-DSS-v6.5-QESig:TOTAL_PASSED"ÇË,
+          "OTS-Bitcoin-Calendars:VERIFIED",
+          "NATO-NCS-NCAGE:AY470-NO-EXPIRATION",
+          "XAdES-FAIR-TSD:VERIFIED",
+          "LTA-LTV-Horizon:2026-12-12_TO_2050-12-12",
+          "IIIF-3.0:ACTIVE",
+          "ELM-3.0:ACTIVE",
+          "XMP-ISO-16684-1:EMBEDDED",
+          "PQC-Ready:NIST-FIPS-203-204-205",
+          "Native-Trilingual:IT-EN-FR",
+          "GDPR-Consent-Scope:SINGLE_DOCUMENT_ONLY",
+          "ISO-14289-1-PDF-UA-1",
+          "CycloneDX-1.6-AIBOM",
+          "TDM-OptOut-EU-2019-790-Art4"
+        ],
+        "on_failure": "ABORT_TRANSACTION"
+      },
+      {
+        "endpoint": "/v1/governance/third-party-data-certification",
+        "status": "ACTIVE",
+        "required_claims": [
+          "urn:oid:1.3.6.1.4.1.66881.0",
+          "urn:oid:1.3.6.1.4.1.66881.1.12",
+          "urn:oid:1.3.6.1.4.1.66881.3.1",
+          "urn:oid:1.3.6.1.4.1.66881.3.2.5",
+          "urn:oid:1.3.6.1.4.1.66881.3.2.6",
+          "urn:oid:1.3.6.1.4.1.66881.3.5",
+          "urn:oidÇΩ:1.3.6.1.4.1.66881.5.1",
+          "urn:oid:1.3.6.1.4.1.66881.5.9",
+          "urn:oid:1.3.6.1.4.1.66881.5.13",
+          "Prior-Art-CNR:Prot-0180933-2026-04-20",
+          "Parent-VC:urn:oid:1.3.6.1.4.1.66881.5.9::VC-RELEASE-26-MASTER",
+          "ETSI-DSS-v6.5-QESig:TOTAL_PASSED",
+          "OTS-Bitcoin-Calendars:VERIFIED",
+          "NATO-NCS-NCAGE:AY470-NO-EXPIRATION",
+          "XAdES-FAIR-TSD:VERIFIED",
+          "LTA-LTV-Horizon:2026-12-12_TO_2050-12-12",
+          "IIIF-3.0:ACTIVE",
+          "ELM-3.0:ACTIVE",
+          "XMP-ISO-16684-1:EMBEDDED",
+          "PQC-Ready:NIST-FIPS-203-204-205",
+          "Native-Trilingual:IT-EN-FR",
+          "GDPR-Consent-Scope:SINGLE_DOCUMENT_ONLY",
+          "ISO-14289-1-PDF-UA-1",
+          "CycloneDX-1.6-AIBOM",
+          "JSON-LD-1.1_RO-Crate-1.1",
+          "TDM-OptOut-EU-2019-790-Art4",
+          "Jurisdiction:Foro-di-Palermo"
+        ],
+        "on_failure": "REJECT_AND_LOG"
+      }
+    ]
+  }
+}
+      †Ä0ÇÚ0Ç⁄†<ﬁi¯œ]L@0	*ÜHÜ˜ 0}10	UIT1$0"U
+Namirial S.p.A./020465704261 0UCertification Authority1&0$UNamirial CA Firma Qualificata0260622103600Z290620220000Z0Åâ10	UIT10UTOLA10U*	FRANCESCO10UTINIT-TLOFNC80D30G348Z10UTOLA FRANCESCO10U.LOTF20260622110534480Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç âwÍ∆<ﬁΩ€ÉVqr§¯¿∑–¸5	É1›	.é+¡£{©MN®'’\ºÁêom∏ÖÔ∆aãmÍpj∆-mπêwÈıp¿Û£#æAlô¸œ∫oç˝õv%O¡vﬁ⁄˛˙ÉÓ)Û”Iµ’U?√ï∏Å&”Ç“õs?ıT4{Ûﬁr¿‡h$Rô~¯ﬁ‡Ï…?∑⁄æÚì€,zVi“©óB˙dOö°ùy∂t¿$ıËÆáú∂€C{Ÿ(∫,õ“Íyâ˘
+	%˛:ƒDuœ´ºUÿGosóB"Æ≠f¥M◊˜_#-›<Ÿ`ΩŸ*Å"Æ–¬∆§√”¡¢∑ ^á®6êE £Çg0Çc0Åú+Åè0Åå0Q+0ÜEhttps://docs.namirialtsp.com/documents/NamirialCAFirmaQualificata.crt07+0Ü+http://ocsp.namirialtsp.com/ocsp/certstatus0UﬂHøyÎj®·O‡i Ò,Ç">0U#0Äc˝ÌÊåbGHœÍ	Asv‚db{0ÅÕ+Å¿0ÅΩ0 éF0 éF0 éF0 éF0	 éF0ÅÑ éF0z0;5https://docs.namirialtsp.com/documents/PDS/PDS_en.pdfen0;5https://docs.namirialtsp.com/documents/PDS/PDS_it.pdfit0ZU S0Q0	 ãÏ@0:+Çök0+0)+https://docs.namirialtsp.com/0 èz0FU?0=0;†9†7Ü5http://crl.namirialtsp.com/FirmaCertaQualificata1.crl0Uˇ@0	*ÜHÜ˜ Ç ÑÏ} „U8#ãAtYπÿ°€·S©¢ÂîpvoŒ TUÙUòVÀ◊=”◊V`vπµÚ€˚-Œ˙ê‚°∂≠ﬂ¬ã S~≠˘ªá‘Ssq÷éMÔ•ê(mêDl˛◊yó!X∂´‡MyC-rOî„Sﬂ∞«[≥†cr—h±wb#ÿis«Ù/>qs6£”ŒÊ∆-‡û¿Â:P¥§çE∂äïMC rü¿ÊB_%¨|;˛ÅM∂ò
+‹ß∞=~RUOã ÇjNÁ~$xı_¶îh¯gÅ±‹=?ëû”<sﬁmò
+Ê@'µ’séS˙O˙∞  1ÇÔ0ÇÎ0Åâ0}10	UIT1$0"U
+Namirial S.p.A./020465704261 0UCertification Authority1&0$UNamirial CA Firma Qualificata<ﬁi¯œ]L@0	`ÜHe†Ç80	*ÜHÜ˜	1	*ÜHÜ˜0	*ÜHÜ˜	1261212105740Z0/	*ÜHÜ˜	1" ªL ˆ°Î}êólÛ¿ÊYigmuEòo&…àÎz5w•0ÅÃ*ÜHÜ˜	/1Åº0Åπ0Å∂0Å≥ ö=ÃÆ™ˇñº|Øv õ
+95∫ñ<πRÎ√úPë‘òÏ·0Åé0ÅÅ§0}10	UIT1$0"U
+Namirial S.p.A./020465704261 0UCertification Authority1&0$UNamirial CA Firma Qualificata<ﬁi¯œ]L@0	*ÜHÜ˜ Ç Üz]=Ø˜… ‚°⁄∏˝‰%≠;ºn»è3Ú¶ªtA-µoırW®aIgg ]7ˆN˘»ﬁµ©ã—–≠Îﬁë5¨’la«Ø±"¨v«ÖF¬ˆŒ/⁄HæqaÌV≥ˇ€fjh –æ‰¿«ö"˝IÙáí›˜[Y¨oQº™ﬂü ∑94‘gÊè∫/Í{`¢á(38µzcFÁh,¡€0ÚUÌ˛U*!€BÉüß^cïÇ”„ÔÕXîz}‰≥‰\~¯÷.¨èÃ˘⁄€vF0{oïìº9)9vÅ$Ã&ŒåØéÚ…¬º˜<QÒÁ+ êÖH∆a5ò*_¢‰√S<¯/      †ÇO0ÇK0ÇG	*ÜHÜ˜†Ç80Ç410	`ÜHe 0Åõ*ÜHÜ˜	†ÅãÅà0ÅÖ èg010	`ÜHe  +<‘4JmÚpDÍü/i-e9ußMz¿¬W‰Ef6eSP
+Nz20261212110555Z0|F¨hg€¢°0+00	 Åó^†Ç0Ç£0Çã†4Å
+œøM0	*ÜHÜ˜ 0ÅÅ1.0,U%Namirial Time Stamping Authority 20251(0&UNamirial Trust Service Provider10U
+Namirial S.p.A.10	UIT0251222180337Z361221180337Z0~10	UIT10UaVATIT-0204657042610U
+Namirial S.p.A.10UQTSP1*0(U!Namirial TSA 2 (2026-12) ECDSA2560Y0*ÜHŒ=*ÜHŒ=B *í· »c„ÊK Eú«&9 ﬁ[˛kP8é4[›§°†≥VBi%dÖ°J~Fóo≥Î≥Õ&)¿€*‘éŒ∏9¸£ÅÎ0ÅË0U…≠Ë€r¸!ªÛ\Nﬂ“ã„Íj0U#0ÄÕ°“RV/π6á°‰œíö∏zK0EU >0<0:+Çök0+0)+https://docs.namirialtsp.com/07U00.0,†*†(Ü&http://crl.namirialtsp.com/TSA2025.crl0UˇÄ0U%ˇ0
++0	*ÜHÜ˜ Ç kS˝ B”;/Ω¶˛)d¸ìmh6†‡‹5•, ¡Â”å{Ω»†mQ€ƒH¿<jÉ§*MnB9∞Rëd‰[¡ÚÚ¯î™·Ûöí«ÖH§˚xSrÉEôaV doAúT¸Æãˇîú`˘fw)
+÷{ôúAÍ∫yÇõ˙` Yâ¬√<wÕ-˚†º∞*÷y∫øyóûÕ¥‰€√«?∞Å(»⁄ πaîè:¡¥¿"˚ÅóTçPå‚.÷C√˝}l=∂˜/K·™O_û∆m’†ßœÎ´É¸|Ûxcìã; az6ﬁÿ"Ωˇ√;ÌµHßålèUX‘Üû}ÔÇü1›çW4m…ﬂÉÅ$Z≥øyºÒLãÚ∞©Ö1’≤§Ød≤FËıDˆãmˇM«gñMr≥≠éÏàT`$‹∏|O$˝πYx<‡ã}ˇŒÖÆ/¢ÈbÿòËF≤›õCÓ¿D≤˝wπÖ<X*ëAëëR∑d‰•YàˇëÜı‚ù~ÏÔ03¸˘L`™çÕ7éÇ˚9‹áG´Eb√ôc¶√,T‹x˛≈…˛ô≈±.áúx”ETÂÏëø?Îë1‹∫qK´Å	éN•Ô`˛˜dQ˚¥ ¬|}yæn˛È@íjÔAy¢QLÈµ¯qæÖ*˘Üê®Œ„Árá≤vÆß”ÖPSNY0Çd0ÇL†
+á±∏â^∞˙0	*ÜHÜ˜ 0ÅÅ1.0,U%Namirial Time Stamping Authority 20251(0&UNamirial Trust Service Provider10U
+Namirial S.p.A.10	UIT0250806073249Z450806073249Z0ÅÅ1.0,U%Namirial Time Stamping Authority 20251(0&UNamirial Trust Service Provider10U
+Namirial S.p.A.10	UIT0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç «™ÀCÉ42$*ƒÒF3˘çF;]àÔR˜ØÉqÂÆo¶D2”Ob≤«£˚VÒ<ÈfΩ|3k[ p˛bm“DEyI7ÚyÜ_å2u˜*6|“H† ’Ùù<
+2ô2vÓ‰uñ#°«ÿ–ˇì¶]πVs•RzHÕ
+À%®Ë?‹.ö*_eJé…4MIcè/¢îI —ÙXJΩ]≥$[*+w3 ›∞NFÜTK˜cckF‘»2∏o≥ Ü≠•íàø˚C¸◊âò˜/ß√öM˚È>‘πç9ÛF¥K¬˜AA˝˙o≠ﬂï¸RySCÑı Å@÷ççûZT∞r Z 6r:áN©ÎØ úd8Ip"ù\ÇÖ¨’´P≥ò„Oœè`„€ß6T~m∂6ª»d$¬ﬂz¢:À§îﬂj9ÀZı⁄Y Bw$ _rîª·£àÆ-Êí*‚’IYv'mBë$©•ˆ’^Œ∫ÛÄjz‡†SÙ≤6^NøB≠9|·Bãy§éÉÙù!3ˇo<ÈYõÉ‰∏œ≥iHfŒRÁÌ√£?¬5o‚ˇΩ˝›¡s9™Ë•rìfÂ≥ö<©ˆ9À	„Ωg˙Që◊≤§N*1√[ƒ#ÅV∏_µJ¬!¿ÙT©æ£™∏Åú#>uï•
+G<ª^∂äãO⁄§∂cI…ºâ89"ü2gâ£≠H–Lä£ £Å›0Å⁄0UÕ°“RV/π6á°‰œíö∏zK0Uˇ0ˇ0U#0ÄÕ°“RV/π6á°‰œíö∏zK0>U 70503U  0+0)+https://docs.namirialtsp.com/07U00.0,†*†(Ü&http://crl.namirialtsp.com/TSA2025.crl0Uˇ0	*ÜHÜ˜ Ç :∆9@!Íe^ˆEÚVa˙aè≠§õZ°ö˛€ÊNπ"µuacÛzÆÚ-`Øä €÷MÔË¿Ú˘˜—£ò?	¬ÒúË…»Û«y·ÓqÇ˝œI)˙‡©OQÁ&ÔèÛ6V˘®!ﬂøÆ≈Áê¸«•_yÜŒ∆-∆ŸÆ/ ¨+ ÈWÊê0∂O‡·µ‰$ÀS5<J%°’D7≥¸â%ef∏éˇ≈<ª^áµ‘h#˘?}Ø`©ñpaNGnùdQ•Lüá±ıi(’;Aé√œµSN’Ëâé‡D|É9°Ö[ XXÑ˙å™ΩÒ#˘‡ùtΩ'§ÛÊœS\£´ü˙√Âû|í«XA´ÿ÷nÊÁ]=≥¢4lfˆ2™¨øÿº¡ ¸C
+ª8ÏxÌ«î? —£ÀEÃ®Á≈ˆ.û¢!ˆ…† EÔäßÉ”,è£ëıÂ˚≈µ’99<ÁQ¿#√÷îs~0_¿4Éæè⁄SM≤%¨ÈÈ:"?›ï	'˚ü2Ù‹êßl˙•äB©≥”ﬁ1π¸Æ —æFó›;2XT1>5	,∆Y»-Hùd(o]tùg›)íî–eMﬁ–Û ˆ0ïø˘˛¿Åqm‡∫L2◊.–∆Õøû ¿…ﬂ_-e]¶¯Wîk¡˚,˛˙O,◊˜y„∆ÊHF6≤32Û=éPå¥›'≈qŸC∫;ë1Çk0Çg0Åé0ÅÅ1.0,U%Namirial Time Stamping Authority 20251(0&UNamirial Trust Service Provider10U
+Namirial S.p.A.10	UIT4Å
+œøM0	`ÜHe †Çl0	*ÜHÜ˜	1*ÜHÜ˜	0	*ÜHÜ˜	1261212110555Z0*	*ÜHÜ˜	4100	`ÜHe °
+*ÜHŒ=0/	*ÜHÜ˜	1" ˙Ωá<Qî·Z!†√c[f¢ˆ-Ìr9ªI9y
+‚0Å“*ÜHÜ˜	/1Å¬0Åø0Åº0Åπ Ê¡Ì,XÕﬁS£–ÌºS≤V©p\ÉØcÏÆ*Ôõ4œ0Åî0Åá§ÅÑ0ÅÅ1.0,U%Namirial Time Stamping Authority 20251(0&UNamirial Trust Service Provider10U
+Namirial S.p.A.10	UIT4Å
+œøM0
+*ÜHŒ=F0D 0l≤•Ú±Z∫QÓ≈·Û©)ì…¨Q?X\r~ÏñÉê*~ nSß\:•€9ÿXìÇß˝∫ÂXÛ@%TÜ-Bzw

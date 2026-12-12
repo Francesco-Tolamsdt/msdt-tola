@@ -1,0 +1,215 @@
+0Çw®*ÜHÜ˜	†Çwó0ÇwìÇi70Ä	*ÜHÜ˜†Ä0Ä10	`ÜHe0Ä	*ÜHÜ˜†Ä$ÄÇË<?xml version="1.0" encoding="UTF-8"?>
+<msdtGovernanceDeclaration xmlns="https://francesco-tolamsdt.github.io/msdt-tola/ns/governance-declaration/1.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmlns:oid="urn:oid:1.3.6.1.4.1.66881.1.12" documentId="MSDT-GDPR-CONSENT-2026-12-12" version="1.0" issuedDate="2026-12-12" status="READY_FOR_QESIG_PADES_LTA_AND_OTS">
+  <header>
+    <frameworkTitle>METODO SCIENTIFICO DIGITALE TOLA (MSDT) ‚Äî OID 1.3.6.1.4.1.66881.1.12 | NASA NSPIRES &amp; SAM.gov (UEI RS1WV68E4WZ3) Aerospace Governance Framework</frameworkTitle>
+    <oidResolver>https://oid-base.com/get/1.3.6.1.4.1.66881.1.12</oidResolver>
+    <ianaPen>66881</ianaPen>
+    <primaryOid>1.3.6.1.4.1.66881.1.12</primaryOid>
+    <samGovUei>RS1WV68E4WZ3</samGovUei>
+    <natoNcage>AY470</natoNcage>
+    <euPic>860441411</euPic>
+    <exclusiveJurisdiction>Foro di Palermo, Italy</exclusiveJurisdiction>
+    <preservationHoriÇËzon startDate="2026-12-12" targetExpirationDate="2050-12-12" v26Baseline="2046-10-11" v27Baseline="2046-10-31">
+      <mechanism>PAdES-LTA / CAdES-LTA / XAdES-LTA with RFC 3161 periodic re-timestamping and Post-Quantum readiness (NIST FIPS 203, 204, 205)</mechanism>
+    </preservationHorizon>
+    <cnrPriorArt priorArtDate="2026-04-20" registrationNumber="0180933" registrationDate="2026-04-20" administrationCode="cnr" aooCode="AN02EB1" registerCode="cnrAN02EB1">
+      <agidSchema>http://www.agid.gov.it/protocollo/pec/ (ConfermaRicezione v3.0.0)</agidSchema>
+      <originalPecMessageId>&lt;opec228.20260418180901.11226.01.1.02@pec-email.com&gt;</originalPecMessageId>
+      <originalPecTimestamp>2026-04-18T18:09:01</originalPecTimestamp>
+      <originalPecSubject>Fwd: Deposito asseverazione tecnica per conformit√† ex Regolamento UE 2024/1689 ‚Äì Protocollo MSDT/2026 ‚Äì Trasparenza amministrativa e data certa ‚Äì Prof. Francesco Tola ( Tlofnc80d30g348z)</originalPecSubject>
+    </cnrPriorAÇËrt>
+    <zenodoChain>
+      <conceptDoi>10.5281/zenodo.20177271</conceptDoi>
+      <baseDoiRelease27>10.5281/zenodo.23865862</baseDoiRelease27>
+      <release25Doi>10.5281/zenodo.23304298</release25Doi>
+      <release26Doi>10.5281/zenodo.23397323</release26Doi>
+      <parentSha256>24a284243b9e4a8362688846c4f7457788417c805a9609673967d16560824057</parentSha256>
+      <parentVcV26>urn:oid:1.3.6.1.4.1.66881.5.9::VC-RELEASE-26-MASTER</parentVcV26>
+      <merkleRootV26>d7c3aed7131a13234e230a6e4becbae6d6946bf74a279f6b54d5af8794263aa5</merkleRootV26>
+    </zenodoChain>
+    <geospatialAnchorsWgs84>
+      <anchor role="OPERATIONAL_AND_LEGAL_HEADQUARTERS">
+        <location>Partinico (PA), Sicilia, Italia</location>
+        <latitude>38.1189 N</latitude>
+        <longitude>13.1178 E</longitude>
+        <jurisdiction>Foro di Palermo, Italy</jurisdiction>
+      </anchor>
+      <anchor role="SCIENTIFIC_ARCHIVAL_HUB">
+        <location>Zenodo / CERN, Geneva, Switzerland</location>
+        <latitude>4ÇË6.2330 N</latitude>
+        <longitude>6.0532 E</longitude>
+        <conceptDoi>https://doi.org/10.5281/zenodo.20177271</conceptDoi>
+      </anchor>
+    </geospatialAnchorsWgs84>
+  </header>
+  <trilingualSections>
+    <section lang="it-IT" title="SEZIONE I ‚Äî ITALIANO">
+      <article number="1">
+        <title>Identit√† del Supervisore Umano e Ambito di Consenso (GDPR)</title>
+        <text>Il sottoscritto Prof. Francesco Tola (C.F. TLOFNC80D30G348Z, nato a Partinico il 30 aprile 1980, residente in Via Ruggero Settimo n. 67, 90047 Partinico, PA, Italia, domiciliato in Botticino, BS, Italia; PEC ufficiale: francesco.tolamsdt@registerpec.it; email istituzionale/NSPIRES: dottortola1000@gmail.com), in qualit√† di autore e supervisore umano sovrano (Human-in-the-Loop) ex Articolo 14 e Articolo 50 del Regolamento (UE) 2024/1689 (AI Act), dichiara che il consenso al trattamento dei dati personali riferito al presente atto ha ambito strettamente limitato al singolo documento (SINGLE_DOCUMENTÇË_ONLY) ai sensi del Regolamento (UE) 2016/679 (GDPR, Artt. 5(1)(c), 6(1)(a), 7, 9(2)(a), 15‚Äì22) e del D.Lgs. 196/2003 (come modificato dal D.Lgs. 101/2018). √à esclusa qualsiasi profilazione automatizzata o cessione a terzi non autorizzata.</text>
+      </article>
+      <article number="2">
+        <title>Principio di Sovranit√† Umana e Determinismo Operativo</title>
+        <text>Ogni esecuzione algoritmica o verifica automatizzata riconducibile all'architettura MSDT opera sotto controllo umano diretto e non sostituisce la decisione o la responsabilit√† del supervisore umano: ¬´Alla fine il discorso √® uno solo: la macchina esegue e verifica, ma a controllare e decidere resto io.¬ª</text>
+      </article>
+      <article number="3">
+        <title>Ancoraggio OID Primario (1.3.6.1.4.1.66881.1.12) e Albero IANA PEN 66881</title>
+        <text>Il presente framework opera sotto IANA Private Enterprise Number (PEN) 66881 (1.3.6.1.4.1.66881) e individua quale nodo primario 1.3.6.1.4.1.6688ÇË1.1.12 (ISO 28000 Supply Chain Security Management Notarization), risolvibile tramite https://oid-base.com/get/1.3.6.1.4.1.66881.1.12, in raccordo con i rami attivi dell'albero OID (0, 1, 3, 4, 5, inclusi .3.1 Proof of Liveness, .3.2.5 Academy, .3.2.6 High-Risk Systems &amp; Human Oversight, .3.5 Microcredentials / ELM 3.0, .5.1 NATO NCAGE, .5.8 Cross-Border Procurement, .5.9 Global Macrofinance, .5.13 Global Insurance &amp; ESA).</text>
+      </article>
+      <article number="4">
+        <title>Accreditamenti Transatlantici (SAM.gov, NASA NSPIRES, NATO NCAGE, EU PIC)</title>
+        <text>L'impianto √® raccordato con SAM.gov (registrazione attiva sotto Legal Business Name FRANCESCO TOLA, Doing Business As METODO SCIENTIFICO DIGITALE TOLA (MSDT), UEI RS1WV68E4WZ3 e CAGE/NCAGE AY470), NASA NSPIRES (accreditamento attivo allineato allo UEI RS1WV68E4WZ3 in regime No-Exchange-of-Funds per enti non statunitensi, con Francesco Tola come Primary OPOC e Filippo Tola tola_filippo@virgilio.it coÇËme Alternate OPOC per il solo portale NASA NSPIRES) ed EU PIC 860441411 sul portale europeo Funding &amp; Tenders.</text>
+      </article>
+      <article number="5">
+        <title>Catena Zenodo, FAIR, RO-Crate 1.1 e Tutela della Propriet√† Intellettuale (TDM Opt-Out)</title>
+        <text>L'architettura si collega al Concept DOI 10.5281/zenodo.20177271, alla Master Release Versione 27 (AIP) (Base DOI: 10.5281/zenodo.23865862, preceduta dalle Release 25 10.5281/zenodo.23304298 e 26 10.5281/zenodo.23397323) e all'impronta padre SHA-256 24a284243b9e4a8362688846c4f7457788417c805a9609673967d16560824057. La licenza CC BY 4.0 √® concessa esclusivamente per citazione accademica; √® espressamente vietato ogni web scraping, estrazione massiva o addestramento/fine-tuning di modelli di intelligenza artificiale ai sensi dell'Articolo 4 della Direttiva (UE) 2019/790.</text>
+      </article>
+      <article number="6">
+        <title>Bridge con la Versione 26, Firme Qualificate e Notarizzazione BitcoÇËin</title>
+        <text>Il nodo eredita la W3C Verifiable Credential urn:oid:1.3.6.1.4.1.66881.5.9::VC-RELEASE-26-MASTER (Merkle Root v26 d7c3aed7131a13234e230a6e4becbae6d6946bf74a279f6b54d5af8794263aa5) e si appoggia a firme qualificate Namirial (QESig), verifiche ETSI DSS (TOTAL_PASSED), impronta biometrica vocale firmata CAdES (06082b60d926d011e8f7309ae890ee04f7594e2ec7ebd8c106c326a0142d6057, riferita al file oid 1.3.6.1.4.1.66881.3.1_oid Proof of livenss.ogg.p7m) e prove temporali decentralizzate OpenTimestamps su blockchain Bitcoin.</text>
+      </article>
+      <article number="7">
+        <title>Accessibilit√† Universale (PDF/UA-1, PDF/A-2a, WCAG 2.2 AAA)</title>
+        <text>Il documento √® predisposto per l'esportazione conforme a PDF/UA-1 (ISO 14289-1:2014), PDF/UA-2 (ISO 14289-2:2024), PDF/A-2a (ISO 19005-2), EN 301 549, W3C WCAG 2.2 Level AAA e WAI-ARIA 1.2, con struttura Tagged PDF logica, contrasto elevato, allineamento a sinistra e scioglimento esplicito degli acronimiÇË alla prima occorrenza.</text>
+      </article>
+      <article number="8">
+        <title>Trilinguismo Lineare Attivo e Foro Competente</title>
+        <text>Le sezioni in Italiano (it-IT), Inglese (en-US) e Francese (fr-FR) sono formulate nativamente senza appiattimento semantico da traduzione automatica. In caso di controversia giudiziaria √® stabilita la giurisdizione esclusiva del Foro di Palermo, Italia.</text>
+      </article>
+      <article number="9">
+        <title>Riserva di Aggiornamento e Controllo Finale</title>
+        <text>Ogni modifica, integrazione o estensione operativa del presente quadro documentale resta subordinata all'approvazione e alla firma del supervisore umano Prof. Francesco Tola.</text>
+      </article>
+      <article number="10">
+        <title>Assegnazione NATO NCAGE AY470, Busta FAIR XAdES/TSD e Atti Fondativi di Luglio 2026</title>
+        <text>Integra il codice NATO NCAGE AY470 (senza scadenza nell'ambito del NATO Codification System), la busta FAIRÇË RDF/XML firmata XAdES-BASIC e marcata temporalmente Namirial TSA 2 (2026-11) ECDSA256 (MSDT-PARCS-ROOT_Metodo-Scientifico-Digitale-Tola_FAIR-FULL-PUBLIC_signed.xml.tsd, SHA-256 ce1e9b75d8bd7eb051709bfd56fc7e8b0d4b3eda2b09c5a9ae5795dee5d925d9, Valuation Floor IAS 38 / OIC 24 EUR 963.000,00, OID 1.3.6.1.4.1.66881.5.13, Dossier PDF SHA-256 214d9eb4740bcae152b388b37583ebb26395122b52f2e4495515d07d0f085359) e la triade fondativa Clausola di Inclusione Dinamica Aperta dell'8 luglio 2026 (10.5281/zenodo.20177272, Sessione MSDT-LOG-20260707-UHS).</text>
+      </article>
+      <article number="11">
+        <title>Orizzonte LTA/LTV fino al 2050, Standard IIIF, ELM 3.0, XMP, Coordinate Geospaziali e Prior Art CNR</title>
+        <text>Estensione LTA/LTV dal 12 dicembre 2026 al 12 dicembre 2050 (PAdES-LTA / CAdES-LTA / XAdES-LTA, eIDAS 2.0, ETSI EN 319 102-1, RFC 3161, NIST FIPS 203-205) con raccordo agli orizzonti storici del 2046-10-11 (v26) e 2046-10-31 (v27 AIP) e nota sulla minimizzazione delÇËl'indirizzo fisico in agent.json rispetto al registro oid-base.com; supporto a IIIF 3.0, ELM 3.0 (urn:oid:1.3.6.1.4.1.66881.3.5) e XMP (ISO 16684-1); coordinate WGS84 di Partinico (38.1189¬∞ N, 13.1178¬∞ E) e Zenodo/CERN Ginevra (46.2330¬∞ N, 6.0532¬∞ E); Prior Art CNR del 20 aprile 2026 (Prot. N. 0180933, cnr / AN02EB1 / cnrAN02EB1, PEC 2026-04-18 18:09:01).</text>
+      </article>
+    </section>
+    <section lang="en-US" title="SECTION II ‚Äî ENGLISH">
+      <article number="1">
+        <title>Human Supervisor Identity and Scope of Consent (GDPR)</title>
+        <text>The undersigned Prof. Francesco Tola (Tax ID: TLOFNC80D30G348Z, born in Partinico on April 30, 1980, residing at Via Ruggero Settimo n. 67, 90047 Partinico, PA, Italy, domiciled in Botticino, BS, Italy; official PEC: francesco.tolamsdt@registerpec.it; institutional/NSPIRES email: dottortola1000@gmail.com), acting as author and sovereign human supervisor (Human-in-the-Loop) pursuant to Articles 14 and 50 of Regulation (EÇËU) 2024/1689 (AI Act), declares that personal data processing consent for this instrument is strictly limited to a single document (SINGLE_DOCUMENT_ONLY) under Regulation (EU) 2016/679 (GDPR, Arts. 5(1)(c), 6(1)(a), 7, 9(2)(a), 15‚Äì22) and Italian Legislative Decree 196/2003 (as amended by Legislative Decree 101/2018). Automated profiling or unauthorized third-party transfers are prohibited.</text>
+      </article>
+      <article number="2">
+        <title>Principle of Human Sovereignty and Operational Determinism</title>
+        <text>Every algorithmic execution or automated verification under the MSDT architecture operates under direct human control and never replaces the human supervisor's decision or responsibility: &quot;In the end, there is only one rule: the machine executes and verifies, but I remain the one who controls and decides.&quot;</text>
+      </article>
+      <article number="3">
+        <title>Primary OID Anchor (1.3.6.1.4.1.66881.1.12) and IANA PEN 66881 Tree</titlÇËe>
+        <text>This framework operates under IANA Private Enterprise Number (PEN) 66881 (1.3.6.1.4.1.66881) and designates primary node 1.3.6.1.4.1.66881.1.12 (ISO 28000 Supply Chain Security Management Notarization), resolvable via https://oid-base.com/get/1.3.6.1.4.1.66881.1.12, aligned with active OID branches (0, 1, 3, 4, 5, including .3.1 Proof of Liveness, .3.2.5 Academy, .3.2.6 High-Risk Systems &amp; Human Oversight, .3.5 Microcredentials / ELM 3.0, .5.1 NATO NCAGE, .5.8 Cross-Border Procurement, .5.9 Global Macrofinance, .5.13 Global Insurance &amp; ESA).</text>
+      </article>
+      <article number="4">
+        <title>Transatlantic Accreditations (SAM.gov, NASA NSPIRES, NATO NCAGE, EU PIC)</title>
+        <text>Aligned with SAM.gov (active registration under Legal Business Name FRANCESCO TOLA, Doing Business As METODO SCIENTIFICO DIGITALE TOLA (MSDT), UEI RS1WV68E4WZ3, and CAGE/NCAGE AY470), NASA NSPIRES (active accreditation aligned with UEI RS1WV68E4WZ3 under No-ExchangeÇË-of-Funds for non-U.S. entities, with Francesco Tola as Primary OPOC and Filippo Tola tola_filippo@virgilio.it as Alternate OPOC for NASA NSPIRES only), and EU PIC 860441411 on the European Funding &amp; Tenders portal.</text>
+      </article>
+      <article number="5">
+        <title>Zenodo Chain, FAIR, RO-Crate 1.1, and Intellectual Property Protection (TDM Opt-Out)</title>
+        <text>Links to Concept DOI 10.5281/zenodo.20177271, Master Release Versione 27 (AIP) (Base DOI: 10.5281/zenodo.23865862, preceded by Releases 25 10.5281/zenodo.23304298 and 26 10.5281/zenodo.23397323), and parent SHA-256 digest 24a284243b9e4a8362688846c4f7457788417c805a9609673967d16560824057. CC BY 4.0 applies solely to academic citation; web scraping, bulk extraction, or training/fine-tuning of AI models is strictly prohibited pursuant to Article 4 of Directive (EU) 2019/790.</text>
+      </article>
+      <article number="6">
+        <title>Release 26 Bridge, Qualified Signatures, and Bitcoin NotarizationÇË</title>
+        <text>Inherits W3C Verifiable Credential urn:oid:1.3.6.1.4.1.66881.5.9::VC-RELEASE-26-MASTER (Merkle Root v26 d7c3aed7131a13234e230a6e4becbae6d6946bf74a279f6b54d5af8794263aa5) and relies on Namirial qualified signatures (QESig), ETSI DSS (TOTAL_PASSED) validations, CAdES-signed voice biometric proof (06082b60d926d011e8f7309ae890ee04f7594e2ec7ebd8c106c326a0142d6057, referencing oid 1.3.6.1.4.1.66881.3.1_oid Proof of livenss.ogg.p7m), and Bitcoin OpenTimestamps proofs.</text>
+      </article>
+      <article number="7">
+        <title>Universal Accessibility (PDF/UA-1, PDF/A-2a, WCAG 2.2 AAA)</title>
+        <text>Prepared for export compliant with PDF/UA-1 (ISO 14289-1:2014), PDF/UA-2 (ISO 14289-2:2024), PDF/A-2a (ISO 19005-2), EN 301 549, W3C WCAG 2.2 Level AAA, and WAI-ARIA 1.2, with logical Tagged PDF structure, high contrast, left alignment, and full acronym expansion on first occurrence.</text>
+      </article>
+      <article number="8">
+        <title>Active LinearÇË Trilingualism and Jurisdiction</title>
+        <text>Italian (it-IT), English (en-US), and French (fr-FR) sections are natively drafted without machine-translation flattening. Exclusive jurisdiction lies with the Court of Palermo, Italy.</text>
+      </article>
+      <article number="9">
+        <title>Modification Reserve and Final Control</title>
+        <text>Any modification, supplement, or operational extension remains subject to approval and signature by the human supervisor Prof. Francesco Tola.</text>
+      </article>
+      <article number="10">
+        <title>NATO NCAGE AY470 Assignment, FAIR XAdES/TSD Envelope, and July 2026 Foundational Acts</title>
+        <text>Incorporates NATO NCAGE AY470 (non-expiring under NATO Codification System), XAdES-BASIC and Namirial TSA 2 (2026-11) ECDSA256 timestamped FAIR RDF/XML envelope (MSDT-PARCS-ROOT_Metodo-Scientifico-Digitale-Tola_FAIR-FULL-PUBLIC_signed.xml.tsd, SHA-256 ce1e9b75d8bd7eb051709bfd56fc7e8b0d4b3eda2b09c5a9ae5795dee5d925d9ÇË, Valuation Floor IAS 38 / OIC 24 EUR 963,000.00, OID 1.3.6.1.4.1.66881.5.13, Master PDF SHA-256 214d9eb4740bcae152b388b37583ebb26395122b52f2e4495515d07d0f085359), and the July 8, 2026 Open Dynamic Inclusion Clause triad (10.5281/zenodo.20177272, Session MSDT-LOG-20260707-UHS).</text>
+      </article>
+      <article number="11">
+        <title>LTA/LTV Horizon through 2050, IIIF, ELM 3.0, XMP, Geospatial Coordinates, and CNR Prior Art</title>
+        <text>LTA/LTV horizon from December 12, 2026 through December 12, 2050 (PAdES-LTA / CAdES-LTA / XAdES-LTA, eIDAS 2.0, ETSI EN 319 102-1, RFC 3161, NIST FIPS 203-205) extending historical 2046-10-11 (v26) and 2046-10-31 (v27 AIP) horizons, with data-minimization note on physical address redaction in agent.json vs oid-base.com; IIIF 3.0, ELM 3.0 (urn:oid:1.3.6.1.4.1.66881.3.5), and XMP (ISO 16684-1) support; WGS84 coordinates for Partinico (38.1189¬∞ N, 13.1178¬∞ E) and Zenodo/CERN Geneva (46.2330¬∞ N, 6.0532¬∞ E); and CNR Prior Art of April ÇË20, 2026 (Prot. N. 0180933, cnr / AN02EB1 / cnrAN02EB1, PEC 2026-04-18 18:09:01).</text>
+      </article>
+    </section>
+    <section lang="fr-FR" title="SECTION III ‚Äî FRAN√áAIS">
+      <article number="1">
+        <title>Identit√© du Superviseur Humain et Port√©e du Consentement (RGPD)</title>
+        <text>Le soussign√© Prof. Francesco Tola (Code fiscal : TLOFNC80D30G348Z, n√© √† Partinico le 30 avril 1980, r√©sidant Via Ruggero Settimo n. 67, 90047 Partinico, PA, Italie, domicili√© √† Botticino, BS, Italie ; PEC officielle : francesco.tolamsdt@registerpec.it ; courriel institutionnel/NSPIRES : dottortola1000@gmail.com), en qualit√© d'auteur et de superviseur humain souverain (Human-in-the-Loop) au titre des Articles 14 et 50 du R√®glement (UE) 2024/1689 (AI Act), d√©clare que le consentement au traitement des donn√©es personnelles relatif au pr√©sent acte est strictement limit√© √† un document unique (SINGLE_DOCUMENT_ONLY) au sens du R√®glement (UE) 2016/679 (RGPD, Art. 5(1)(c), 6ÇË(1)(a), 7, 9(2)(a), 15‚Äì22) et du D√©cret l√©gislatif italien 196/2003 (tel que modifi√© par le D√©cret l√©gislatif 101/2018). Tout profilage automatis√© ou transfert non autoris√© √† des tiers est exclu.</text>
+      </article>
+      <article number="2">
+        <title>Principe de Souverainet√© Humaine et D√©terminisme Op√©rationnel</title>
+        <text>Toute ex√©cution algorithmique ou v√©rification automatis√©e relevant de l'architecture MSDT s'exerce sous contr√¥le humain direct et ne remplace jamais la d√©cision ni la responsabilit√© du superviseur humain : ¬´En fin de compte, le principe est unique : la machine ex√©cute et v√©rifie, mais c'est moi qui contr√¥le et qui d√©cide.¬ª</text>
+      </article>
+      <article number="3">
+        <title>Ancrage OID Primaire (1.3.6.1.4.1.66881.1.12) et Arbre IANA PEN 66881</title>
+        <text>Ce cadre op√®re sous le num√©ro IANA Private Enterprise Number (PEN) 66881 (1.3.6.1.4.1.66881) et d√©signe le n≈ìud primaire 1.3.6.1.4.1.66881.1.1ÇË2 (ISO 28000 Supply Chain Security Management Notarization), r√©soluble via https://oid-base.com/get/1.3.6.1.4.1.66881.1.12, en coh√©rence avec les branches actives de l'arbre OID (0, 1, 3, 4, 5, incluant .3.1 Proof of Liveness, .3.2.5 Academy, .3.2.6 High-Risk Systems &amp; Human Oversight, .3.5 Microcredentials / ELM 3.0, .5.1 NATO NCAGE, .5.8 Cross-Border Procurement, .5.9 Global Macrofinance, .5.13 Global Insurance &amp; ESA).</text>
+      </article>
+      <article number="4">
+        <title>Accr√©ditations Transatlantiques (SAM.gov, NASA NSPIRES, NATO NCAGE, EU PIC)</title>
+        <text>Rattach√© √† SAM.gov (enregistrement actif sous Legal Business Name FRANCESCO TOLA, Doing Business As METODO SCIENTIFICO DIGITALE TOLA (MSDT), UEI RS1WV68E4WZ3 et CAGE/NCAGE AY470), NASA NSPIRES (accr√©ditation active align√©e sur l'UEI RS1WV68E4WZ3 sous le r√©gime No-Exchange-of-Funds pour entit√©s non am√©ricaines, avec Francesco Tola comme Primary OPOC et Filippo Tola tola_filippo@virgilio.it cÇËomme Alternate OPOC pour le portail NASA NSPIRES uniquement) et EU PIC 860441411 sur le portail europ√©en Funding &amp; Tenders.</text>
+      </article>
+      <article number="5">
+        <title>Cha√Æne Zenodo, FAIR, RO-Crate 1.1 et Protection de la Propri√©t√© Intellectuelle (TDM Opt-Out)</title>
+        <text>Rattach√© au Concept DOI 10.5281/zenodo.20177271, √† la Master Release Versione 27 (AIP) (Base DOI : 10.5281/zenodo.23865862, pr√©c√©d√©e des Releases 25 10.5281/zenodo.23304298 et 26 10.5281/zenodo.23397323) et √† l'empreinte parente SHA-256 24a284243b9e4a8362688846c4f7457788417c805a9609673967d16560824057. La licence CC BY 4.0 est accord√©e exclusivement pour citation acad√©mique ; le web scraping, l'extraction massive ou l'entra√Ænement/fine-tuning de mod√®les d'intelligence artificielle sont express√©ment interdits au titre de l'Article 4 de la Directive (UE) 2019/790.</text>
+      </article>
+      <article number="6">
+        <title>Pont avec la Version 26, Signatures QualifÇËi√©es et Notarisation Bitcoin</title>
+        <text>H√©rite de la W3C Verifiable Credential urn:oid:1.3.6.1.4.1.66881.5.9::VC-RELEASE-26-MASTER (Merkle Root v26 d7c3aed7131a13234e230a6e4becbae6d6946bf74a279f6b54d5af8794263aa5) et s'appuie sur les signatures qualifi√©es Namirial (QESig), validations ETSI DSS (TOTAL_PASSED), preuve biom√©trique vocale sign√©e CAdES (06082b60d926d011e8f7309ae890ee04f7594e2ec7ebd8c106c326a0142d6057, relative au fichier oid 1.3.6.1.4.1.66881.3.1_oid Proof of livenss.ogg.p7m) et preuves temporelles OpenTimestamps sur Bitcoin.</text>
+      </article>
+      <article number="7">
+        <title>Accessibilit√© Universelle (PDF/UA-1, PDF/A-2a, WCAG 2.2 AAA)</title>
+        <text>Pr√©par√© pour une exportation conforme √† PDF/UA-1 (ISO 14289-1:2014), PDF/UA-2 (ISO 14289-2:2024), PDF/A-2a (ISO 19005-2), EN 301 549, W3C WCAG 2.2 Niveau AAA et WAI-ARIA 1.2, avec structure Tagged PDF logique, contraste √©lev√©, alignement √† gauche et d√©veloppement complet des acronymÇËes d√®s leur premi√®re occurrence.</text>
+      </article>
+      <article number="8">
+        <title>Trilinguisme Lin√©aire Actif et Juridiction Comp√©tente</title>
+        <text>Les sections en Italien (it-IT), Anglais (en-US) et Fran√ßais (fr-FR) sont r√©dig√©es nativement sans appauvrissement s√©mantique par traduction automatique. Tout litige judiciaire rel√®ve de la comp√©tence exclusive du Tribunal de Palerme (Foro di Palermo), Italie.</text>
+      </article>
+      <article number="9">
+        <title>R√©serve de Modification et Contr√¥le Final</title>
+        <text>Toute modification, ajout ou extension op√©rationnelle demeure subordonn√© √† l'approbation et √† la signature du superviseur humain Prof. Francesco Tola.</text>
+      </article>
+      <article number="10">
+        <title>Attribution NATO NCAGE AY470, Enveloppe FAIR XAdES/TSD et Actes Fondateurs de Juillet 2026</title>
+        <text>Int√®gre le code NATO NCAGE AY470 (sans expiration dans le cadre du NATO Codification SÇËystem), l'enveloppe FAIR RDF/XML sign√©e XAdES-BASIC et horodat√©e Namirial TSA 2 (2026-11) ECDSA256 (MSDT-PARCS-ROOT_Metodo-Scientifico-Digitale-Tola_FAIR-FULL-PUBLIC_signed.xml.tsd, SHA-256 ce1e9b75d8bd7eb051709bfd56fc7e8b0d4b3eda2b09c5a9ae5795dee5d925d9, Valuation Floor IAS 38 / OIC 24 963 000,00 EUR, OID 1.3.6.1.4.1.66881.5.13, Dossier PDF SHA-256 214d9eb4740bcae152b388b37583ebb26395122b52f2e4495515d07d0f085359) et la triade fondatrice Clause d'Inclusion Dynamique Ouverte du 8 juillet 2026 (10.5281/zenodo.20177272, Session MSDT-LOG-20260707-UHS).</text>
+      </article>
+      <article number="11">
+        <title>Horizon LTA/LTV jusqu'en 2050, Normes IIIF, ELM 3.0, XMP, Coordonn√©es G√©ospatiales et Prior Art CNR</title>
+        <text>Horizon LTA/LTV du 12 d√©cembre 2026 au 12 d√©cembre 2050 (PAdES-LTA / CAdES-LTA / XAdES-LTA, eIDAS 2.0, ETSI EN 319 102-1, RFC 3161, NIST FIPS 203-205) prolongeant les horizons historiques du 2046-10-11 (v26) et du 2046-10-31 (v27 AIP), avec note de mÇÊinimisation de l'adresse physique dans agent.json par rapport au registre oid-base.com ; prise en charge d'IIIF 3.0, ELM 3.0 (urn:oid:1.3.6.1.4.1.66881.3.5) et XMP (ISO 16684-1) ; coordonn√©es WGS84 de Partinico (38.1189¬∞ N, 13.1178¬∞ E) et Zenodo/CERN Gen√®ve (46.2330¬∞ N, 6.0532¬∞ E) ; Prior Art CNR du 20 avril 2026 (Prot. N. 0180933, cnr / AN02EB1 / cnrAN02EB1, PEC 2026-04-18 18:09:01).</text>
+      </article>
+    </section>
+  </trilingualSections>
+</msdtGovernanceDeclaration>
+      †Ä0ÇÚ0Ç⁄†<ﬁi¯œ]L@0	*ÜHÜ˜ 0}10	UIT1$0"U
+Namirial S.p.A./020465704261 0UCertification Authority1&0$UNamirial CA Firma Qualificata0260622103600Z290620220000Z0Åâ10	UIT10UTOLA10U*	FRANCESCO10UTINIT-TLOFNC80D30G348Z10UTOLA FRANCESCO10U.LOTF20260622110534480Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç âwÍ∆<ﬁΩ€ÉVqr§¯¿∑–¸5	É1›	.é+¡£{©MN®'’\ºÁêom∏ÖÔ∆aãmÍpj∆-mπêwÈıp¿Û£#æAlô¸œ∫oç˝õv%O¡vﬁ⁄˛˙ÉÓ)Û”Iµ’U?√ï∏Å&”Ç“õs?ıT4{Ûﬁr¿‡h$Rô~¯ﬁ‡Ï…?∑⁄æÚì€,zVi“©óB˙dOö°ùy∂t¿$ıËÆáú∂€C{Ÿ(∫,õ“Íyâ˘
+	%˛:ƒDuœ´ºUÿGosóB"Æ≠f¥M◊˜_#-›<Ÿ`ΩŸ*Å"Æ–¬∆§√”¡¢∑ ^á®6êE £Çg0Çc0Åú+Åè0Åå0Q+0ÜEhttps://docs.namirialtsp.com/documents/NamirialCAFirmaQualificata.crt07+0Ü+http://ocsp.namirialtsp.com/ocsp/certstatus0UﬂHøyÎj®·O‡i Ò,Ç">0U#0Äc˝ÌÊåbGHœÍ	Asv‚db{0ÅÕ+Å¿0ÅΩ0 éF0 éF0 éF0 éF0	 éF0ÅÑ éF0z0;5https://docs.namirialtsp.com/documents/PDS/PDS_en.pdfen0;5https://docs.namirialtsp.com/documents/PDS/PDS_it.pdfit0ZU S0Q0	 ãÏ@0:+Çök0+0)+https://docs.namirialtsp.com/0 èz0FU?0=0;†9†7Ü5http://crl.namirialtsp.com/FirmaCertaQualificata1.crl0Uˇ@0	*ÜHÜ˜ Ç ÑÏ} „U8#ãAtYπÿ°€·S©¢ÂîpvoŒ TUÙUòVÀ◊=”◊V`vπµÚ€˚-Œ˙ê‚°∂≠ﬂ¬ã S~≠˘ªá‘Ssq÷éMÔ•ê(mêDl˛◊yó!X∂´‡MyC-rOî„Sﬂ∞«[≥†cr—h±wb#ÿis«Ù/>qs6£”ŒÊ∆-‡û¿Â:P¥§çE∂äïMC rü¿ÊB_%¨|;˛ÅM∂ò
+‹ß∞=~RUOã ÇjNÁ~$xı_¶îh¯gÅ±‹=?ëû”<sﬁmò
+Ê@'µ’séS˙O˙∞  1ÇÔ0ÇÎ0Åâ0}10	UIT1$0"U
+Namirial S.p.A./020465704261 0UCertification Authority1&0$UNamirial CA Firma Qualificata<ﬁi¯œ]L@0	`ÜHe†Ç80	*ÜHÜ˜	1	*ÜHÜ˜0	*ÜHÜ˜	1261212105740Z0/	*ÜHÜ˜	1" 4t/`]ƒ[WhqWÚfl“Å≥Œ·ó4˝)œıp…≠0ÅÃ*ÜHÜ˜	/1Åº0Åπ0Å∂0Å≥ ö=ÃÆ™ˇñº|Øv õ
+95∫ñ<πRÎ√úPë‘òÏ·0Åé0ÅÅ§0}10	UIT1$0"U
+Namirial S.p.A./020465704261 0UCertification Authority1&0$UNamirial CA Firma Qualificata<ﬁi¯œ]L@0	*ÜHÜ˜ Ç WY+®Såüp—4m} KV≈∞mﬂs|8πøkª|l©	ÊæmªL¿æ9·ÑiEö°ÉÅÑõne¬ÍU3F$éÅfBìï¯Å†aπp◊≈€/Hº¥ƒı˚oØdíå •ôOÃ Å˛îWT–áœˇ∂4È∆§è:c&/–F|SLñqa‡}%Rˆà J8GL8bRâ”≤±ì'ºëŸ°°[πO∫∫_«a°ˆD
+À‡µë”‘Œ2∂å3Ìîa‡ËßP<™∑)µQ∑√<álEV"≈c{$Ó+FE—jã<™9Ú)b¬!~≈|KáKÜ)“i{Ù˛π^∑…Xpì Éä¯3O}ŒQ      †ÇQ0ÇM0ÇI	*ÜHÜ˜†Ç:0Ç610	`ÜHe 0Åõ*ÜHÜ˜	†ÅãÅà0ÅÖ èg010	`ÜHe  »∏|∑ÿB±q⁄ í¬§FoŸhÖDêØ¨ÎèÁ·ﬁÂ»ZÖ¯„…G√Ï20261212110718Z0,âYò≤"d°0+00	 Åó^†Ç0Ç£0Çã†4Å
+œøM0	*ÜHÜ˜ 0ÅÅ1.0,U%Namirial Time Stamping Authority 20251(0&UNamirial Trust Service Provider10U
+Namirial S.p.A.10	UIT0251222180337Z361221180337Z0~10	UIT10UaVATIT-0204657042610U
+Namirial S.p.A.10UQTSP1*0(U!Namirial TSA 2 (2026-12) ECDSA2560Y0*ÜHŒ=*ÜHŒ=B *í· »c„ÊK Eú«&9 ﬁ[˛kP8é4[›§°†≥VBi%dÖ°J~Fóo≥Î≥Õ&)¿€*‘éŒ∏9¸£ÅÎ0ÅË0U…≠Ë€r¸!ªÛ\Nﬂ“ã„Íj0U#0ÄÕ°“RV/π6á°‰œíö∏zK0EU >0<0:+Çök0+0)+https://docs.namirialtsp.com/07U00.0,†*†(Ü&http://crl.namirialtsp.com/TSA2025.crl0UˇÄ0U%ˇ0
++0	*ÜHÜ˜ Ç kS˝ B”;/Ω¶˛)d¸ìmh6†‡‹5•, ¡Â”å{Ω»†mQ€ƒH¿<jÉ§*MnB9∞Rëd‰[¡ÚÚ¯î™·Ûöí«ÖH§˚xSrÉEôaV doAúT¸Æãˇîú`˘fw)
+÷{ôúAÍ∫yÇõ˙` Yâ¬√<wÕ-˚†º∞*÷y∫øyóûÕ¥‰€√«?∞Å(»⁄ πaîè:¡¥¿"˚ÅóTçPå‚.÷C√˝}l=∂˜/K·™O_û∆m’†ßœÎ´É¸|Ûxcìã; az6ﬁÿ"Ωˇ√;ÌµHßålèUX‘Üû}ÔÇü1›çW4m…ﬂÉÅ$Z≥øyºÒLãÚ∞©Ö1’≤§Ød≤FËıDˆãmˇM«gñMr≥≠éÏàT`$‹∏|O$˝πYx<‡ã}ˇŒÖÆ/¢ÈbÿòËF≤›õCÓ¿D≤˝wπÖ<X*ëAëëR∑d‰•YàˇëÜı‚ù~ÏÔ03¸˘L`™çÕ7éÇ˚9‹áG´Eb√ôc¶√,T‹x˛≈…˛ô≈±.áúx”ETÂÏëø?Îë1‹∫qK´Å	éN•Ô`˛˜dQ˚¥ ¬|}yæn˛È@íjÔAy¢QLÈµ¯qæÖ*˘Üê®Œ„Árá≤vÆß”ÖPSNY0Çd0ÇL†
+á±∏â^∞˙0	*ÜHÜ˜ 0ÅÅ1.0,U%Namirial Time Stamping Authority 20251(0&UNamirial Trust Service Provider10U
+Namirial S.p.A.10	UIT0250806073249Z450806073249Z0ÅÅ1.0,U%Namirial Time Stamping Authority 20251(0&UNamirial Trust Service Provider10U
+Namirial S.p.A.10	UIT0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç «™ÀCÉ42$*ƒÒF3˘çF;]àÔR˜ØÉqÂÆo¶D2”Ob≤«£˚VÒ<ÈfΩ|3k[ p˛bm“DEyI7ÚyÜ_å2u˜*6|“H† ’Ùù<
+2ô2vÓ‰uñ#°«ÿ–ˇì¶]πVs•RzHÕ
+À%®Ë?‹.ö*_eJé…4MIcè/¢îI —ÙXJΩ]≥$[*+w3 ›∞NFÜTK˜cckF‘»2∏o≥ Ü≠•íàø˚C¸◊âò˜/ß√öM˚È>‘πç9ÛF¥K¬˜AA˝˙o≠ﬂï¸RySCÑı Å@÷ççûZT∞r Z 6r:áN©ÎØ úd8Ip"ù\ÇÖ¨’´P≥ò„Oœè`„€ß6T~m∂6ª»d$¬ﬂz¢:À§îﬂj9ÀZı⁄Y Bw$ _rîª·£àÆ-Êí*‚’IYv'mBë$©•ˆ’^Œ∫ÛÄjz‡†SÙ≤6^NøB≠9|·Bãy§éÉÙù!3ˇo<ÈYõÉ‰∏œ≥iHfŒRÁÌ√£?¬5o‚ˇΩ˝›¡s9™Ë•rìfÂ≥ö<©ˆ9À	„Ωg˙Që◊≤§N*1√[ƒ#ÅV∏_µJ¬!¿ÙT©æ£™∏Åú#>uï•
+G<ª^∂äãO⁄§∂cI…ºâ89"ü2gâ£≠H–Lä£ £Å›0Å⁄0UÕ°“RV/π6á°‰œíö∏zK0Uˇ0ˇ0U#0ÄÕ°“RV/π6á°‰œíö∏zK0>U 70503U  0+0)+https://docs.namirialtsp.com/07U00.0,†*†(Ü&http://crl.namirialtsp.com/TSA2025.crl0Uˇ0	*ÜHÜ˜ Ç :∆9@!Íe^ˆEÚVa˙aè≠§õZ°ö˛€ÊNπ"µuacÛzÆÚ-`Øä €÷MÔË¿Ú˘˜—£ò?	¬ÒúË…»Û«y·ÓqÇ˝œI)˙‡©OQÁ&ÔèÛ6V˘®!ﬂøÆ≈Áê¸«•_yÜŒ∆-∆ŸÆ/ ¨+ ÈWÊê0∂O‡·µ‰$ÀS5<J%°’D7≥¸â%ef∏éˇ≈<ª^áµ‘h#˘?}Ø`©ñpaNGnùdQ•Lüá±ıi(’;Aé√œµSN’Ëâé‡D|É9°Ö[ XXÑ˙å™ΩÒ#˘‡ùtΩ'§ÛÊœS\£´ü˙√Âû|í«XA´ÿ÷nÊÁ]=≥¢4lfˆ2™¨øÿº¡ ¸C
+ª8ÏxÌ«î? —£ÀEÃ®Á≈ˆ.û¢!ˆ…† EÔäßÉ”,è£ëıÂ˚≈µ’99<ÁQ¿#√÷îs~0_¿4Éæè⁄SM≤%¨ÈÈ:"?›ï	'˚ü2Ù‹êßl˙•äB©≥”ﬁ1π¸Æ —æFó›;2XT1>5	,∆Y»-Hùd(o]tùg›)íî–eMﬁ–Û ˆ0ïø˘˛¿Åqm‡∫L2◊.–∆Õøû ¿…ﬂ_-e]¶¯Wîk¡˚,˛˙O,◊˜y„∆ÊHF6≤32Û=éPå¥›'≈qŸC∫;ë1Çm0Çi0Åé0ÅÅ1.0,U%Namirial Time Stamping Authority 20251(0&UNamirial Trust Service Provider10U
+Namirial S.p.A.10	UIT4Å
+œøM0	`ÜHe †Çl0	*ÜHÜ˜	1*ÜHÜ˜	0	*ÜHÜ˜	1261212110718Z0*	*ÜHÜ˜	4100	`ÜHe °
+*ÜHŒ=0/	*ÜHÜ˜	1" ,Ö‚ıJ¢€î„Ób,:ã
+Â,Í*l""G‡i$‘$]0Å“*ÜHÜ˜	/1Å¬0Åø0Åº0Åπ Ê¡Ì,XÕﬁS£–ÌºS≤V©p\ÉØcÏÆ*Ôõ4œ0Åî0Åá§ÅÑ0ÅÅ1.0,U%Namirial Time Stamping Authority 20251(0&UNamirial Trust Service Provider10U
+Namirial S.p.A.10	UIT4Å
+œøM0
+*ÜHŒ=H0F! £>hã˚ZZ ˝ﬁ4óë/^M*œûml·ûxÌV®R! Á‰4T?o+ŸÚ…›OskÜ Móu~d™˝ß∑¨ÇE4
