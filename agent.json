@@ -14,7 +14,8 @@
       "first_registration_authority": {
         "name": "Francesco Tola",
         "jurisdiction_territory": "Partinico (PA), Italy",
-        "address_policy": "REDACTED_IN_API_SEE_SIGNED_LEGAL_DECLARATION"
+        "address_policy": "REDACTED_IN_API_SEE_SIGNED_LEGAL_DECLARATION",
+        "external_registry_alignment_note": "Plaintext physical address is publicly listed on the external oid-base.com registry; intentionally redacted in this M2M/A2A manifest under GDPR Art. 5(1)(c) data minimization."
       },
       "transatlantic_a2a_m2m_convergence": {
         "sam_gov_uei_12_char": "RS1WV68E4WZ3",
@@ -22,8 +23,21 @@
         "eu_pic": "860441411",
         "nasa_nspires": "ACTIVE_VERIFIED_PRIMARY_OPOC",
         "m2m_role": "Deterministic cryptographic bridge between European OID/PIC infrastructure and US Federal/Defense registries",
-        "a2a_role": "Autonomous agent interoperability gate enforcing ISO 28000, Art. 14 EU AI Act human oversight, v26 Verifiable Credential inheritance, and TDM Opt-Out"
+        "a2a_role": "Autonomous agent interoperability gate enforcing ISO 28000, Art. 14 EU AI Act human oversight, v26 Verifiable Credential inheritance, CNR Prior Art, and TDM Opt-Out"
       }
+    },
+    "prior_art_cnr_2026_04_20": {
+      "prior_art_date": "2026-04-20",
+      "legal_effect": "Established scientific priority and certain date (data certa) under Italian administrative transparency and Regulation (EU) 2024/1689 (AI Act)",
+      "agid_xml_schema": "http://www.agid.gov.it/protocollo/pec/ (ConfermaRicezione v3.0.0)",
+      "codice_amministrazione": "cnr",
+      "codice_aoo": "AN02EB1",
+      "codice_registro": "cnrAN02EB1",
+      "numero_registrazione": "0180933",
+      "data_registrazione": "2026-04-20",
+      "original_pec_message_id": "<opec228.20260418180901.11226.01.1.02@pec-email.com>",
+      "original_pec_submission_timestamp": "2026-04-18T18:09:01",
+      "original_pec_subject": "Fwd: Deposito asseverazione tecnica per conformità ex Regolamento UE 2024/1689 – Protocollo MSDT/2026 – Trasparenza amministrativa e data certa – Prof. Francesco Tola ( Tlofnc80d30g348z)"
     },
     "v26_a2a_m2m_bridge": {
       "bridge_mode": "ACTIVE_INHERITANCE_AND_VERIFICATION",
@@ -39,7 +53,7 @@
       },
       "inherited_ministerial_protocols": {
         "mimit_uibm": "Prot. N. 0015259 del 20/04/2026",
-        "cnr_amministrazione": "Prot. N. 2026-CNR0A00-0180933 del 20/04/2026 (AOO AN02EB1)",
+        "cnr_amministrazione": "Prot. N. 0180933 del 20/04/2026 (CodiceAmministrazione: cnr | AOO: AN02EB1 | Registro: cnrAN02EB1)",
         "garante_privacy_gpdp": "Prot. N. 0064604/26 del 28/04/2026"
       },
       "post_quantum_readiness": [
@@ -179,6 +193,11 @@
       "lta_ltv_preservation_horizon": {
         "start_date_utc": "2026-12-12T00:00:00Z",
         "target_expiration_utc": "2050-12-12T23:59:59Z",
+        "historical_baseline_horizons": {
+          "v26_verifiable_credential": "2046-10-11",
+          "v27_zenodo_aip_manifesto": "2046-10-31"
+        },
+        "extension_mechanism": "Periodic RFC 3161 re-timestamping and Post-Quantum re-sealing extending historical 2046 baselines to 2050-12-12",
         "standards": [
           "eIDAS 2.0 (Regulation (EU) 2024/1183)",
           "ETSI EN 319 102-1 (LTV / LTA)",
@@ -278,7 +297,8 @@
         },
         "accessible": {
           "signature_standard": "PAdES-LTA",
-          "trust_horizon_expiration": "2050-12-12",
+          "historical_v27_trust_horizon": "2046-10-31",
+          "extended_oid_1_12_trust_horizon": "2050-12-12",
           "accessibility_standards": [
             "ISO/IEC 40500:2012 (WCAG 2.2 Level AAA)",
             "ISO 14289-1 (PDF/UA-1)",
@@ -561,7 +581,7 @@
           "name": "Francesco Tola",
           "role": "Primary OPOC (Organization Point of Contact)",
           "email": "dottortola1000@gmail.com",
-          "mobile_phone": "+393204097947"
+          "institutional_pec": "francesco.tolamsdt@registerpec.it"
         },
         "alternate_opoc": {
           "name": "Filippo Tola",
@@ -569,7 +589,6 @@
           "scope": "NASA_NSPIRES_ONLY",
           "sam_gov_affiliation": false,
           "email": "tola_filippo@virgilio.it",
-          "mobile_phone": "+393209176570",
           "address_policy": "OMITTED_BY_DESIGN"
         },
         "authorized_activities": [
@@ -597,6 +616,7 @@
           "urn:oid:1.3.6.1.4.1.66881.3.2.6",
           "urn:oid:1.3.6.1.4.1.66881.5",
           "urn:oid:1.3.6.1.4.1.66881.5.8",
+          "Prior-Art-CNR:Prot-0180933-2026-04-20",
           "Parent-VC:urn:oid:1.3.6.1.4.1.66881.5.9::VC-RELEASE-26-MASTER",
           "ETSI-DSS-v6.5-QESig:TOTAL_PASSED",
           "OTS-Bitcoin-Calendars:VERIFIED",
@@ -630,8 +650,8 @@
           "urn:oid:1.3.6.1.4.1.66881.3.1",
           "urn:oid:1.3.6.1.4.1.66881.3.2.6",
           "SAM_UEI:RS1WV68E4WZ3",
-          "NATO_NCAGE:AY470",
           "NASA_NSPIRES_PRIMARY_OPOC:VERIFIED",
+          "Prior-Art-CNR:Prot-0180933-2026-04-20",
           "Parent-VC:urn:oid:1.3.6.1.4.1.66881.5.9::VC-RELEASE-26-MASTER",
           "ETSI-DSS-v6.5-QESig:TOTAL_PASSED",
           "OTS-Bitcoin-Calendars:VERIFIED",
@@ -663,6 +683,7 @@
           "urn:oid:1.3.6.1.4.1.66881.5.1",
           "urn:oid:1.3.6.1.4.1.66881.5.9",
           "urn:oid:1.3.6.1.4.1.66881.5.13",
+          "Prior-Art-CNR:Prot-0180933-2026-04-20",
           "Parent-VC:urn:oid:1.3.6.1.4.1.66881.5.9::VC-RELEASE-26-MASTER",
           "ETSI-DSS-v6.5-QESig:TOTAL_PASSED",
           "OTS-Bitcoin-Calendars:VERIFIED",
